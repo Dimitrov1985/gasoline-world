@@ -1,14 +1,65 @@
 {
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "articles": [
     {
-      "id": "live-1796183972006-0",
+      "id": "live-1796287321209-0",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-02",
+      "source": "EUROPE SAYS",
+      "featured": true,
+      "url": "https://www.europesays.com/3416794/",
+      "isLive": true,
+      "title": "Australia’s inflation battle: Why households and businesses are still paying the price",
+      "titleEn": "Australia’s inflation battle: Why households and businesses are still paying the price",
+      "summary": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against",
+      "summaryEn": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against",
+      "body": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against inflation continue to place enormous pressure on the Australian economy. Could a change in ...",
+      "bodyEn": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against inflation continue to place enormous pressure on the Australian economy. Could a change in ..."
+    },
+    {
+      "id": "live-1796287321209-1",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-02",
+      "source": "The Star",
+      "featured": false,
+      "url": "https://www.thestar.com.my/news/nation/2026/12/02/fuel-prices-dec-3-9-ron97-down-10sen-unsubsidised-ron95-diesel-fall-by-5sen-each",
+      "isLive": true,
+      "title": "Fuel prices Dec 3-9: RON97 down 10sen, unsubsidised RON95, diesel fall by 5sen each",
+      "titleEn": "Fuel prices Dec 3-9: RON97 down 10sen, unsubsidised RON95, diesel fall by 5sen each",
+      "summary": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.",
+      "summaryEn": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.",
+      "body": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.\nThe Finance Ministry, in a statement Wednesday (Dec 2), said...",
+      "bodyEn": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.\nThe Finance Ministry, in a statement Wednesday (Dec 2), said..."
+    },
+    {
+      "id": "live-1796287321209-2",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-02",
+      "source": "Livemint",
+      "featured": false,
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-2-check-fuel-rates-in-delhi-gurgaon-noida-mumbai-kolkata-chennai-11796174052514.html",
+      "isLive": true,
+      "title": "Petrol, Diesel prices today, December 2: Check fuel rates in Delhi, Gurgaon, Noida, Mumbai, Kolkata, Chennai",
+      "titleEn": "Petrol, Diesel prices today, December 2: Check fuel rates in Delhi, Gurgaon, Noida, Mumbai, Kolkata, Chennai",
+      "summary": "Petrol, Diesel prices today, Wednesday (December 2): No change was recorded in diesel prices compared to yesterday. Petrol prices also remained unchanged in many Indian cities.",
+      "summaryEn": "Petrol, Diesel prices today, Wednesday (December 2): No change was recorded in diesel prices compared to yesterday. Petrol prices also remained unchanged in many Indian cities.",
+      "body": "Petrol prices on Wednesday (December 2) remained unchanged in many Indian cities. It stands at ₹102.12 per litre in New Delhi, ₹111.21 per litre in Mumbai, ₹111.68 per litre in Bengaluru, ₹116.15 per litre in Hyderabad, ₹107.76 per litre in Chennai, ...",
+      "bodyEn": "Petrol prices on Wednesday (December 2) remained unchanged in many Indian cities. It stands at ₹102.12 per litre in New Delhi, ₹111.21 per litre in Mumbai, ₹111.68 per litre in Bengaluru, ₹116.15 per litre in Hyderabad, ₹107.76 per litre in Chennai, ..."
+    },
+    {
+      "id": "live-1796287321209-3",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
       "date": "2026-12-01",
       "source": "The Financial Express",
-      "featured": true,
+      "featured": false,
       "url": "https://www.financialexpress.com/policy/economy-atf-prices-cut-by-rs-23-5litre-commercial-lpg-hiked-by-rs-20-4399007/",
       "isLive": true,
       "title": "ATF prices cut by Rs 23.5/litre, commercial LPG hiked by Rs 20",
@@ -19,7 +70,7 @@
       "bodyEn": "Jet fuel prices were reduced by nearly Rs 23.5 per litre to Rs 115.008 from Rs 138.50. The reduction assumes significance for airlines, with ATF accounting for up to 40% of their operating costs.\nATF prices were last raised by Rs 1.37 per litre in No..."
     },
     {
-      "id": "live-1796183972006-1",
+      "id": "live-1796287321209-4",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +87,7 @@
       "bodyEn": "Aviation turbine fuel (ATF) prices were cut by about ₹23.5 per litre from Tuesday, while the rates for commercial LPG were increased by ₹20 per 19-kg cylinder in step with divergent trends in their international benchmarks, according to state-owned o..."
     },
     {
-      "id": "live-1796183972006-2",
+      "id": "live-1796287321209-5",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +104,7 @@
       "bodyEn": "New Delhi: Aviation turbine fuel (ATF) prices were cut by about Rs 23.5 per litre from Tuesday, while the rates for commercial LPG were increased by Rs 20 per 19-kg cylinder in step with divergent trends in their international benchmarks, according t..."
     },
     {
-      "id": "live-1796183972006-3",
+      "id": "live-1796287321209-6",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -70,7 +121,7 @@
       "bodyEn": "The Modi government has significantly reduced the windfall tax, or Special Additional Excise Duty (SAED), on exports of diesel and aviation fuel (ATF), effective December 1, 2026.\nNew Delhi: Government-owned oil companies (OMCs) have released the lat..."
     },
     {
-      "id": "live-1796183972006-4",
+      "id": "live-1796287321209-7",
       "flag": "📰",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -87,7 +138,7 @@
       "bodyEn": "Exporters of diesel and aviation turbine fuel (ATF) received tax relief on November 30 as the central government slashed the windfall gains tax on both fuels while retaining a zero-duty regime for petrol.\nThe revised tax rates will come into effect f..."
     },
     {
-      "id": "live-1796183972006-5",
+      "id": "live-1796287321209-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +155,7 @@
       "bodyEn": "BPCL chief Sanjay Khanna said crude oil prices in the range of $75-80 per barrel would make the situation broadly neutral for the company, as diesel sales remain loss-making\nBPCL Chairman and Managing Director Sanjay Khanna (centre) with other senior..."
     },
     {
-      "id": "live-1796183972006-6",
+      "id": "live-1796287321209-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -119,57 +170,6 @@
       "summaryEn": "Diesel to fall by 10 per cent",
       "body": "UAE petrol prices will decline by more than 20 per cent in December, in a move that will provide relief to motorists.\nThe cost of Super 98 petrol will drop 21 per cent to Dh3.28 a litre, while Special 95 is to decrease by 21 per cent to Dh3.16.\nDiese...",
       "bodyEn": "UAE petrol prices will decline by more than 20 per cent in December, in a move that will provide relief to motorists.\nThe cost of Super 98 petrol will drop 21 per cent to Dh3.28 a litre, while Special 95 is to decrease by 21 per cent to Dh3.16.\nDiese..."
-    },
-    {
-      "id": "live-1796183972006-7",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-11-30",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-november-30-how-much-does-fuel-cost-in-delhi-mumbai-bengaluru-11796004598366.html",
-      "isLive": true,
-      "title": "Petrol and diesel prices today, November 30: How much does fuel cost in Delhi, Mumbai, Bengaluru",
-      "titleEn": "Petrol and diesel prices today, November 30: How much does fuel cost in Delhi, Mumbai, Bengaluru",
-      "summary": "Global oil prices edged lower on Monday, putting crude on track for its first monthly decline in five months",
-      "summaryEn": "Global oil prices edged lower on Monday, putting crude on track for its first monthly decline in five months",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
-    },
-    {
-      "id": "live-1796183972006-8",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-11-29",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-november-29-check-fuel-cost-in-delhi-mumbai-bengaluru-11795915563816.html",
-      "isLive": true,
-      "title": "Petrol and diesel prices today, November 29: Check fuel cost in Delhi, Mumbai, Bengaluru",
-      "titleEn": "Petrol and diesel prices today, November 29: Check fuel cost in Delhi, Mumbai, Bengaluru",
-      "summary": "Union Petroleum Minister attributed India's steady fuel prices to the Centre's strategy of cutting excise duties and managing domestic fuel supplies.",
-      "summaryEn": "Union Petroleum Minister attributed India's steady fuel prices to the Centre's strategy of cutting excise duties and managing domestic fuel supplies.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
-    },
-    {
-      "id": "live-1796183972006-9",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-11-28",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-check-rates-in-delhi-mumbai-noida-and-other-cities-on-november-28-11795828659760.html",
-      "isLive": true,
-      "title": "Petrol, diesel prices today: Check rates in Delhi, Mumbai, Noida and other cities on November 28",
-      "titleEn": "Petrol, diesel prices today: Check rates in Delhi, Mumbai, Noida and other cities on November 28",
-      "summary": "Petrol and diesel prices remained largely stable on November 28, with Gurgaon and Noida recording cuts in both fuels. Meanwhile, Middle East tensions kept crude oil prices volatile, while high energy prices added ₹6-7 lakh crore to India's annual burden.",
-      "summaryEn": "Petrol and diesel prices remained largely stable on November 28, with Gurgaon and Noida recording cuts in both fuels. Meanwhile, Middle East tensions kept crude oil prices volatile, while high energy prices added ₹6-7 lakh crore to India's annual burden.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     }
   ]
 }
