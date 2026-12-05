@@ -1,14 +1,65 @@
 {
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-05",
   "articles": [
     {
-      "id": "live-1796398844639-0",
+      "id": "live-1796486809375-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-05",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-5-check-fuel-rates-in-different-cities-across-india-11796435864092.html",
+      "isLive": true,
+      "title": "Petrol and diesel prices today, December 5: Check fuel rates in different cities across India",
+      "titleEn": "Petrol and diesel prices today, December 5: Check fuel rates in different cities across India",
+      "summary": "Petrol prices were unchanged in most listed cities on December 5, while Chennai recorded a two-paise drop. Diesel prices held steady across all 14 cities. CNG rose by ₹2 per kg in Chennai and Mathura.",
+      "summaryEn": "Petrol prices were unchanged in most listed cities on December 5, while Chennai recorded a two-paise drop. Diesel prices held steady across all 14 cities. CNG rose by ₹2 per kg in Chennai and Mathura.",
+      "body": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w...",
+      "bodyEn": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w..."
+    },
+    {
+      "id": "live-1796486809375-1",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-04",
+      "source": "Daily Express",
+      "featured": false,
+      "url": "https://www.express.co.uk/travel/articles/2271732/cheapest-petrol-diesel-prices-postcode",
+      "isLive": true,
+      "title": "Cheapest petrol and diesel prices near you revealed - check postcode",
+      "titleEn": "Cheapest petrol and diesel prices near you revealed - check postcode",
+      "summary": "Find out where the cheapest petrol station is in your area.",
+      "summaryEn": "Find out where the cheapest petrol station is in your area.",
+      "body": "Petrol prices have plunged by a record amount, but drivers could save even more by finding the cheapest filling stations in their local area. Petrol prices fell by a record 16p per litre in November, marking the sharpest single-month drop since 2000,...",
+      "bodyEn": "Petrol prices have plunged by a record amount, but drivers could save even more by finding the cheapest filling stations in their local area. Petrol prices fell by a record 16p per litre in November, marking the sharpest single-month drop since 2000,..."
+    },
+    {
+      "id": "live-1796486809376-2",
+      "flag": "🇮🇷",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-04",
+      "source": "NDTV Profit",
+      "featured": false,
+      "url": "https://www.ndtvprofit.com/markets/omc-borrowings-set-to-double-to-rs-3-lakh-crore-by-march-2027-as-fuel-under-recoveries-mount-12417176",
+      "isLive": true,
+      "title": "OMC Borrowings Set To Double To Rs 3 Lakh Crore By March 2027 As Fuel Under-Recoveries Mount",
+      "titleEn": "OMC Borrowings Set To Double To Rs 3 Lakh Crore By March 2027 As Fuel Under-Recoveries Mount",
+      "summary": "The three OMCs — Indian Oil Corporation, Bharat Petroleum Corporation and Hindustan Petroleum Corporation — have incurred significant losses from selling petrol, diesel and liquefied petroleum gas (LPG) below market prices since February 28, when the US-Iran war broke out.",
+      "summaryEn": "The three OMCs — Indian Oil Corporation, Bharat Petroleum Corporation and Hindustan Petroleum Corporation — have incurred significant losses from selling petrol, diesel and liquefied petroleum gas (LPG) below market prices since February 28, when the US-Iran war broke out.",
+      "body": "Borrowings of state-run oil marketing companies (OMCs) are expected to nearly double to around Rs 3 lakh crore by the end of March 2027, as mounting under-recoveries on petrol, diesel and cooking gas sales increasingly squeeze their cash flows, a sen...",
+      "bodyEn": "Borrowings of state-run oil marketing companies (OMCs) are expected to nearly double to around Rs 3 lakh crore by the end of March 2027, as mounting under-recoveries on petrol, diesel and cooking gas sales increasingly squeeze their cash flows, a sen..."
+    },
+    {
+      "id": "live-1796486809376-3",
       "flag": "🇪🇺",
       "category": "Европа",
       "categoryEn": "Europe",
       "date": "2026-12-03",
       "source": "Proto Thema",
-      "featured": true,
+      "featured": false,
       "url": "https://en.protothema.gr/2026/12/03/pm-tells-president-greece-to-maintain-fuel-subsidies-and-offer-natural-gas-support-to-households-and-small-businesses/",
       "isLive": true,
       "title": "PM tells President Greece to maintain fuel subsidies and offer natural gas support to households and small businesses",
@@ -19,7 +70,7 @@
       "bodyEn": "Greece will keep its petrol and diesel subsidies in place, Prime Minister Kyriakos Mitsotakis told President Konstantinos Tasoulas at their regular monthly meeting. He said tackling inflation and the cost of living remained the government’s top prior..."
     },
     {
-      "id": "live-1796398844640-1",
+      "id": "live-1796486809376-4",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +87,7 @@
       "bodyEn": "Heads up if you're eyeing a Mahindra: starting January 2027, prices for all its petrol, diesel, and electric vehicles are going up by as much as 3.5%. On average, expect about a 1.5% increase.\nMahindra says rising commodity costs are behind this move..."
     },
     {
-      "id": "live-1796398844640-2",
+      "id": "live-1796486809376-5",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +104,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1796398844640-3",
+      "id": "live-1796486809376-6",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -70,7 +121,7 @@
       "bodyEn": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against inflation continue to place enormous pressure on the Australian economy. Could a change in ..."
     },
     {
-      "id": "live-1796398844640-4",
+      "id": "live-1796486809376-7",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +138,7 @@
       "bodyEn": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.\nThe Finance Ministry, in a statement Wednesday (Dec 2), said..."
     },
     {
-      "id": "live-1796398844640-5",
+      "id": "live-1796486809376-8",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -104,7 +155,7 @@
       "bodyEn": "Petrol prices on Wednesday (December 2) remained unchanged in many Indian cities. It stands at ₹102.12 per litre in New Delhi, ₹111.21 per litre in Mumbai, ₹111.68 per litre in Bengaluru, ₹116.15 per litre in Hyderabad, ₹107.76 per litre in Chennai, ..."
     },
     {
-      "id": "live-1796398844640-6",
+      "id": "live-1796486809376-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -119,57 +170,6 @@
       "summaryEn": "State-owned oil firms cut aviation turbine fuel prices by nearly 17%, easing airline costs, while commercial LPG prices rose by Rs 20 per cylinder amid varied international fuel trends. Petrol and diesel rates remain unchanged.",
       "body": "Jet fuel prices were reduced by nearly Rs 23.5 per litre to Rs 115.008 from Rs 138.50. The reduction assumes significance for airlines, with ATF accounting for up to 40% of their operating costs.\nATF prices were last raised by Rs 1.37 per litre in No...",
       "bodyEn": "Jet fuel prices were reduced by nearly Rs 23.5 per litre to Rs 115.008 from Rs 138.50. The reduction assumes significance for airlines, with ATF accounting for up to 40% of their operating costs.\nATF prices were last raised by Rs 1.37 per litre in No..."
-    },
-    {
-      "id": "live-1796398844640-7",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-01",
-      "source": "Outlook Business",
-      "featured": false,
-      "url": "https://www.outlookbusiness.com/economy-and-policy/atf-price-cut-by-235-a-litre-commercial-lpg-rates-rise-by-20-per-19-kg-cylinder",
-      "isLive": true,
-      "title": "ATF price cut by ₹23.5 a litre, commercial LPG rates rise by ₹20 per 19",
-      "titleEn": "ATF price cut by ₹23.5 a litre, commercial LPG rates rise by ₹20 per 19",
-      "summary": "ATF prices fall by ₹23.50 per litre, easing airline costs, while commercial LPG rates rise by ₹20 per cylinder; domestic LPG, petrol and diesel prices remain unchanged.",
-      "summaryEn": "ATF prices fall by ₹23.50 per litre, easing airline costs, while commercial LPG rates rise by ₹20 per cylinder; domestic LPG, petrol and diesel prices remain unchanged.",
-      "body": "Aviation turbine fuel (ATF) prices were cut by about ₹23.5 per litre from Tuesday, while the rates for commercial LPG were increased by ₹20 per 19-kg cylinder in step with divergent trends in their international benchmarks, according to state-owned o...",
-      "bodyEn": "Aviation turbine fuel (ATF) prices were cut by about ₹23.5 per litre from Tuesday, while the rates for commercial LPG were increased by ₹20 per 19-kg cylinder in step with divergent trends in their international benchmarks, according to state-owned o..."
-    },
-    {
-      "id": "live-1796398844640-8",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-01",
-      "source": "Deccan Herald",
-      "featured": false,
-      "url": "https://www.deccanherald.com/business/atf-price-cut-by-rs-235-a-litre-commercial-lpg-rates-rise-by-rs-20-per-19-kg-cylinder-4237350",
-      "isLive": true,
-      "title": "ATF price cut by Rs 23.5 a litre, commercial LPG rates rise by Rs 20 per 19-kg cylinder",
-      "titleEn": "ATF price cut by Rs 23.5 a litre, commercial LPG rates rise by Rs 20 per 19-kg cylinder",
-      "summary": "Commercial LPG rates: State-owned oil firms increased commercial cooking gas prices by Rs 20 per 19-kg cylinder, while domestic LPG and petrol and diesel remained unchanged.",
-      "summaryEn": "Commercial LPG rates: State-owned oil firms increased commercial cooking gas prices by Rs 20 per 19-kg cylinder, while domestic LPG and petrol and diesel remained unchanged.",
-      "body": "New Delhi: Aviation turbine fuel (ATF) prices were cut by about Rs 23.5 per litre from Tuesday, while the rates for commercial LPG were increased by Rs 20 per 19-kg cylinder in step with divergent trends in their international benchmarks, according t...",
-      "bodyEn": "New Delhi: Aviation turbine fuel (ATF) prices were cut by about Rs 23.5 per litre from Tuesday, while the rates for commercial LPG were increased by Rs 20 per 19-kg cylinder in step with divergent trends in their international benchmarks, according t..."
-    },
-    {
-      "id": "live-1796398844640-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-01",
-      "source": "India.com",
-      "featured": false,
-      "url": "https://www.india.com/business/petrol-diesel-fuel-prices-oil-companies-excise-duty-mumbai-delhi-kolkata-chennai-bengaluru-patna-jaipur-air-turbine-fuel-8549452/",
-      "isLive": true,
-      "title": "Petrol, Diesel Prices Today, December 1: Rates remain unchanged; check prices in Delhi, Mumbai, Kolkata, Bengaluru",
-      "titleEn": "Petrol, Diesel Prices Today, December 1: Rates remain unchanged; check prices in Delhi, Mumbai, Kolkata, Bengaluru",
-      "summary": "The Modi government has significantly reduced the windfall tax, or Special Additional Excise Duty (SAED), on exports of diesel and aviation fuel (ATF), effective December 1, 2026.",
-      "summaryEn": "The Modi government has significantly reduced the windfall tax, or Special Additional Excise Duty (SAED), on exports of diesel and aviation fuel (ATF), effective December 1, 2026.",
-      "body": "The Modi government has significantly reduced the windfall tax, or Special Additional Excise Duty (SAED), on exports of diesel and aviation fuel (ATF), effective December 1, 2026.\nNew Delhi: Government-owned oil companies (OMCs) have released the lat...",
-      "bodyEn": "The Modi government has significantly reduced the windfall tax, or Special Additional Excise Duty (SAED), on exports of diesel and aviation fuel (ATF), effective December 1, 2026.\nNew Delhi: Government-owned oil companies (OMCs) have released the lat..."
     }
   ]
 }
