@@ -1,14 +1,65 @@
 {
-  "lastUpdated": "2026-12-05",
+  "lastUpdated": "2026-12-06",
   "articles": [
     {
-      "id": "live-1796486809375-0",
+      "id": "live-1796573334203-0",
+      "flag": "🇸🇦",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-06",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-fuel-rates-stay-unchanged-across-metros-on-december-6-saudi-arabia-cuts-asia-crude-prices-11796520246420.html",
+      "isLive": true,
+      "title": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December 6; Saudi Arabia cuts Asia crude prices",
+      "titleEn": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December 6; Saudi Arabia cuts Asia crude prices",
+      "summary": "Saudi Arabia lowered crude prices for buyers in Asia—its biggest market—for a third straight month as fuel-making profits slump",
+      "summaryEn": "Saudi Arabia lowered crude prices for buyers in Asia—its biggest market—for a third straight month as fuel-making profits slump",
+      "body": "Petrol and diesel prices in India held steady on Sunday, December 6, even as global crude markets remain on edge over the US–Iran war and the closure of the Strait of Hormuz.\nWhile retail auto fuel rates have not budged since the ₹7.50-per-litre hike...",
+      "bodyEn": "Petrol and diesel prices in India held steady on Sunday, December 6, even as global crude markets remain on edge over the US–Iran war and the closure of the Strait of Hormuz.\nWhile retail auto fuel rates have not budged since the ₹7.50-per-litre hike..."
+    },
+    {
+      "id": "live-1796573334203-1",
+      "flag": "🇸🇦",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-05",
+      "source": "Business Today",
+      "featured": false,
+      "url": "https://www.businesstoday.in/latest/economy/story/brent-crude-falls-nearly-20-in-a-month-will-indian-consumers-finally-get-cheaper-petrol-and-diesel-571443-2026-12-05",
+      "isLive": true,
+      "title": "Brent crude falls nearly 20% in a month: Will Indian consumers finally get cheaper petrol and diesel?",
+      "titleEn": "Brent crude falls nearly 20% in a month: Will Indian consumers finally get cheaper petrol and diesel?",
+      "summary": "Saudi Arabia will lower prices for all crude grades sold to Asia for a third consecutive month as declining refining profitability and recovering supplies intensify competition among Persian Gulf producers.",
+      "summaryEn": "Saudi Arabia will lower prices for all crude grades sold to Asia for a third consecutive month as declining refining profitability and recovering supplies intensify competition among Persian Gulf producers.",
+      "body": "State-owned Saudi Aramco has reduced the January selling price of its flagship Arab Light crude by $1 per barrel, taking it to a discount of $8 against the regional benchmark. However, traders and refiners had expected a steeper reduction of $5 per b...",
+      "bodyEn": "State-owned Saudi Aramco has reduced the January selling price of its flagship Arab Light crude by $1 per barrel, taking it to a discount of $8 against the regional benchmark. However, traders and refiners had expected a steeper reduction of $5 per b..."
+    },
+    {
+      "id": "live-1796573334203-2",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-05",
+      "source": "Northern Echo",
+      "featured": false,
+      "url": "https://www.thenorthernecho.co.uk/news/26789160.cheapest-petrol-diesel-prices-darlington-weekend/",
+      "isLive": true,
+      "title": "Cheapest petrol and diesel prices in Darlington this weekend",
+      "titleEn": "Cheapest petrol and diesel prices in Darlington this weekend",
+      "summary": "Here's a list of the cheapest garages in and around Darlington this weekend, according to petrolprices.com.",
+      "summaryEn": "Here's a list of the cheapest garages in and around Darlington this weekend, according to petrolprices.com.",
+      "body": "Petrolprices.com gets its information directly from garages and from users.\nCheapest unleaded around Darlington\nAsda Darlington Automat – 147.7p\nSainsbury's Darlington – 147.9p\nMorrisons Darlington – 147.9p\nMorrisons Morton Park – 147.9p\nShell Haught...",
+      "bodyEn": "Petrolprices.com gets its information directly from garages and from users.\nCheapest unleaded around Darlington\nAsda Darlington Automat – 147.7p\nSainsbury's Darlington – 147.9p\nMorrisons Darlington – 147.9p\nMorrisons Morton Park – 147.9p\nShell Haught..."
+    },
+    {
+      "id": "live-1796573334203-3",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-05",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-5-check-fuel-rates-in-different-cities-across-india-11796435864092.html",
       "isLive": true,
       "title": "Petrol and diesel prices today, December 5: Check fuel rates in different cities across India",
@@ -19,7 +70,7 @@
       "bodyEn": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w..."
     },
     {
-      "id": "live-1796486809375-1",
+      "id": "live-1796573334203-4",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +87,7 @@
       "bodyEn": "Petrol prices have plunged by a record amount, but drivers could save even more by finding the cheapest filling stations in their local area. Petrol prices fell by a record 16p per litre in November, marking the sharpest single-month drop since 2000,..."
     },
     {
-      "id": "live-1796486809376-2",
+      "id": "live-1796573334203-5",
       "flag": "🇮🇷",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +104,7 @@
       "bodyEn": "Borrowings of state-run oil marketing companies (OMCs) are expected to nearly double to around Rs 3 lakh crore by the end of March 2027, as mounting under-recoveries on petrol, diesel and cooking gas sales increasingly squeeze their cash flows, a sen..."
     },
     {
-      "id": "live-1796486809376-3",
+      "id": "live-1796573334203-6",
       "flag": "🇪🇺",
       "category": "Европа",
       "categoryEn": "Europe",
@@ -70,7 +121,7 @@
       "bodyEn": "Greece will keep its petrol and diesel subsidies in place, Prime Minister Kyriakos Mitsotakis told President Konstantinos Tasoulas at their regular monthly meeting. He said tackling inflation and the cost of living remained the government’s top prior..."
     },
     {
-      "id": "live-1796486809376-4",
+      "id": "live-1796573334203-7",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +138,7 @@
       "bodyEn": "Heads up if you're eyeing a Mahindra: starting January 2027, prices for all its petrol, diesel, and electric vehicles are going up by as much as 3.5%. On average, expect about a 1.5% increase.\nMahindra says rising commodity costs are behind this move..."
     },
     {
-      "id": "live-1796486809376-5",
+      "id": "live-1796573334204-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +155,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1796486809376-6",
+      "id": "live-1796573334204-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -119,57 +170,6 @@
       "summaryEn": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against",
       "body": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against inflation continue to place enormous pressure on the Australian economy. Could a change in ...",
       "bodyEn": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against inflation continue to place enormous pressure on the Australian economy. Could a change in ..."
-    },
-    {
-      "id": "live-1796486809376-7",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-02",
-      "source": "The Star",
-      "featured": false,
-      "url": "https://www.thestar.com.my/news/nation/2026/12/02/fuel-prices-dec-3-9-ron97-down-10sen-unsubsidised-ron95-diesel-fall-by-5sen-each",
-      "isLive": true,
-      "title": "Fuel prices Dec 3-9: RON97 down 10sen, unsubsidised RON95, diesel fall by 5sen each",
-      "titleEn": "Fuel prices Dec 3-9: RON97 down 10sen, unsubsidised RON95, diesel fall by 5sen each",
-      "summary": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.",
-      "summaryEn": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.",
-      "body": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.\nThe Finance Ministry, in a statement Wednesday (Dec 2), said...",
-      "bodyEn": "KUALA LUMPUR: The retail price of RON97 petrol will decrease by 10sen per litre, while the prices of non-subsidised RON95 petrol and diesel will each fall by 5sen per litre from Dec 3 to 9.\nThe Finance Ministry, in a statement Wednesday (Dec 2), said..."
-    },
-    {
-      "id": "live-1796486809376-8",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-02",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-2-check-fuel-rates-in-delhi-gurgaon-noida-mumbai-kolkata-chennai-11796174052514.html",
-      "isLive": true,
-      "title": "Petrol, Diesel prices today, December 2: Check fuel rates in Delhi, Gurgaon, Noida, Mumbai, Kolkata, Chennai",
-      "titleEn": "Petrol, Diesel prices today, December 2: Check fuel rates in Delhi, Gurgaon, Noida, Mumbai, Kolkata, Chennai",
-      "summary": "Petrol, Diesel prices today, Wednesday (December 2): No change was recorded in diesel prices compared to yesterday. Petrol prices also remained unchanged in many Indian cities.",
-      "summaryEn": "Petrol, Diesel prices today, Wednesday (December 2): No change was recorded in diesel prices compared to yesterday. Petrol prices also remained unchanged in many Indian cities.",
-      "body": "Petrol prices on Wednesday (December 2) remained unchanged in many Indian cities. It stands at ₹102.12 per litre in New Delhi, ₹111.21 per litre in Mumbai, ₹111.68 per litre in Bengaluru, ₹116.15 per litre in Hyderabad, ₹107.76 per litre in Chennai, ...",
-      "bodyEn": "Petrol prices on Wednesday (December 2) remained unchanged in many Indian cities. It stands at ₹102.12 per litre in New Delhi, ₹111.21 per litre in Mumbai, ₹111.68 per litre in Bengaluru, ₹116.15 per litre in Hyderabad, ₹107.76 per litre in Chennai, ..."
-    },
-    {
-      "id": "live-1796486809376-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-01",
-      "source": "The Financial Express",
-      "featured": false,
-      "url": "https://www.financialexpress.com/policy/economy-atf-prices-cut-by-rs-23-5litre-commercial-lpg-hiked-by-rs-20-4399007/",
-      "isLive": true,
-      "title": "ATF prices cut by Rs 23.5/litre, commercial LPG hiked by Rs 20",
-      "titleEn": "ATF prices cut by Rs 23.5/litre, commercial LPG hiked by Rs 20",
-      "summary": "State-owned oil firms cut aviation turbine fuel prices by nearly 17%, easing airline costs, while commercial LPG prices rose by Rs 20 per cylinder amid varied international fuel trends. Petrol and diesel rates remain unchanged.",
-      "summaryEn": "State-owned oil firms cut aviation turbine fuel prices by nearly 17%, easing airline costs, while commercial LPG prices rose by Rs 20 per cylinder amid varied international fuel trends. Petrol and diesel rates remain unchanged.",
-      "body": "Jet fuel prices were reduced by nearly Rs 23.5 per litre to Rs 115.008 from Rs 138.50. The reduction assumes significance for airlines, with ATF accounting for up to 40% of their operating costs.\nATF prices were last raised by Rs 1.37 per litre in No...",
-      "bodyEn": "Jet fuel prices were reduced by nearly Rs 23.5 per litre to Rs 115.008 from Rs 138.50. The reduction assumes significance for airlines, with ATF accounting for up to 40% of their operating costs.\nATF prices were last raised by Rs 1.37 per litre in No..."
     }
   ]
 }
