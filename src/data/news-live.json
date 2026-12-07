@@ -1,14 +1,65 @@
 {
-  "lastUpdated": "2026-12-06",
+  "lastUpdated": "2026-12-07",
   "articles": [
     {
-      "id": "live-1796573334203-0",
+      "id": "live-1796675461964-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-07",
+      "source": "NewsBytes",
+      "featured": true,
+      "url": "https://www.newsbytesapp.com/news/india/petrol-and-diesel-unchanged-in-india-since-may-rs750-hike/tldr",
+      "isLive": true,
+      "title": "Petrol and diesel unchanged in India since May ₹7.50 hike",
+      "titleEn": "Petrol and diesel unchanged in India since May ₹7.50 hike",
+      "summary": "Petrol and diesel prices remained stable across major Indian cities on December 7, with New Delhi offering some of the lowest rates among metropolitan areas.",
+      "summaryEn": "Petrol and diesel prices remained stable across major Indian cities on December 7, with New Delhi offering some of the lowest rates among metropolitan areas.",
+      "body": "Petrol and diesel prices have not budged on Monday across major cities, even though global oil markets have been pretty up and down lately.\nNew Delhi has some of the lowest rates among major metropolitan cities. Prices have stayed the same since last...",
+      "bodyEn": "Petrol and diesel prices have not budged on Monday across major cities, even though global oil markets have been pretty up and down lately.\nNew Delhi has some of the lowest rates among major metropolitan cities. Prices have stayed the same since last..."
+    },
+    {
+      "id": "live-1796675461964-1",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-07",
+      "source": "Livemint",
+      "featured": false,
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-on-december-7-check-how-much-fuel-costs-in-new-delhi-mumbai-bengaluru-full-list-11796609475665.html",
+      "isLive": true,
+      "title": "Petrol, diesel prices on December 7: Check how much fuel costs in New Delhi, Mumbai, Bengaluru",
+      "titleEn": "Petrol, diesel prices on December 7: Check how much fuel costs in New Delhi, Mumbai, Bengaluru",
+      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 7, even as global crude rates extended their decline for a third session. Here's a look at the latest fuel prices, why domestic rates remain steady and the factors shaping the oil market.",
+      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 7, even as global crude rates extended their decline for a third session. Here's a look at the latest fuel prices, why domestic rates remain steady and the factors shaping the oil market.",
+      "body": "Petrol and diesel prices remained largely unchanged across major Indian cities on Monday (December 7), despite crude oil prices declining for a third consecutive session amid the ongoing conflict in the Middle East.\nWhile retail auto fuel prices have...",
+      "bodyEn": "Petrol and diesel prices remained largely unchanged across major Indian cities on Monday (December 7), despite crude oil prices declining for a third consecutive session amid the ongoing conflict in the Middle East.\nWhile retail auto fuel prices have..."
+    },
+    {
+      "id": "live-1796675461964-2",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-06",
+      "source": "Livemint",
+      "featured": false,
+      "url": "https://www.livemint.com/industry/energy/government-drops-mandatory-10-green-hydrogen-requirement-for-oil-refineries-11796556731178.html",
+      "isLive": true,
+      "title": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol & diesel prices",
+      "titleEn": "India drops 10% green hydrogen mandate for oil refineries over concerns of higher petrol & diesel prices",
+      "summary": "The decision highlights the challenges facing India's energy transition, particularly the need to balance decarbonisation targets with the affordability of essential fuels",
+      "summaryEn": "The decision highlights the challenges facing India's energy transition, particularly the need to balance decarbonisation targets with the affordability of essential fuels",
+      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
+      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
+    },
+    {
+      "id": "live-1796675461964-3",
       "flag": "🇸🇦",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
       "date": "2026-12-06",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-fuel-rates-stay-unchanged-across-metros-on-december-6-saudi-arabia-cuts-asia-crude-prices-11796520246420.html",
       "isLive": true,
       "title": "Petrol, diesel prices today: Fuel rates stay unchanged across metros on December 6; Saudi Arabia cuts Asia crude prices",
@@ -19,7 +70,7 @@
       "bodyEn": "Petrol and diesel prices in India held steady on Sunday, December 6, even as global crude markets remain on edge over the US–Iran war and the closure of the Strait of Hormuz.\nWhile retail auto fuel rates have not budged since the ₹7.50-per-litre hike..."
     },
     {
-      "id": "live-1796573334203-1",
+      "id": "live-1796675461964-4",
       "flag": "🇸🇦",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +87,7 @@
       "bodyEn": "State-owned Saudi Aramco has reduced the January selling price of its flagship Arab Light crude by $1 per barrel, taking it to a discount of $8 against the regional benchmark. However, traders and refiners had expected a steeper reduction of $5 per b..."
     },
     {
-      "id": "live-1796573334203-2",
+      "id": "live-1796675461965-5",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +104,7 @@
       "bodyEn": "Petrolprices.com gets its information directly from garages and from users.\nCheapest unleaded around Darlington\nAsda Darlington Automat – 147.7p\nSainsbury's Darlington – 147.9p\nMorrisons Darlington – 147.9p\nMorrisons Morton Park – 147.9p\nShell Haught..."
     },
     {
-      "id": "live-1796573334203-3",
+      "id": "live-1796675461965-6",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -70,7 +121,7 @@
       "bodyEn": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w..."
     },
     {
-      "id": "live-1796573334203-4",
+      "id": "live-1796675461965-7",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +138,7 @@
       "bodyEn": "Petrol prices have plunged by a record amount, but drivers could save even more by finding the cheapest filling stations in their local area. Petrol prices fell by a record 16p per litre in November, marking the sharpest single-month drop since 2000,..."
     },
     {
-      "id": "live-1796573334203-5",
+      "id": "live-1796675461965-8",
       "flag": "🇮🇷",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +155,7 @@
       "bodyEn": "Borrowings of state-run oil marketing companies (OMCs) are expected to nearly double to around Rs 3 lakh crore by the end of March 2027, as mounting under-recoveries on petrol, diesel and cooking gas sales increasingly squeeze their cash flows, a sen..."
     },
     {
-      "id": "live-1796573334203-6",
+      "id": "live-1796675461965-9",
       "flag": "🇪🇺",
       "category": "Европа",
       "categoryEn": "Europe",
@@ -119,57 +170,6 @@
       "summaryEn": "Greece will maintain petrol and diesel subsidies and extend support to households and small businesses that rely on natural gas, while the prime minister called for changes to how Europe sets electricity prices",
       "body": "Greece will keep its petrol and diesel subsidies in place, Prime Minister Kyriakos Mitsotakis told President Konstantinos Tasoulas at their regular monthly meeting. He said tackling inflation and the cost of living remained the government’s top prior...",
       "bodyEn": "Greece will keep its petrol and diesel subsidies in place, Prime Minister Kyriakos Mitsotakis told President Konstantinos Tasoulas at their regular monthly meeting. He said tackling inflation and the cost of living remained the government’s top prior..."
-    },
-    {
-      "id": "live-1796573334203-7",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-03",
-      "source": "NewsBytes",
-      "featured": false,
-      "url": "https://www.newsbytesapp.com/news/auto/mahindra-raising-petrol-diesel-and-electric-vehicle-prices-january-2027/tldr",
-      "isLive": true,
-      "title": "Mahindra raising petrol, diesel and electric vehicle prices January 2027",
-      "titleEn": "Mahindra raising petrol, diesel and electric vehicle prices January 2027",
-      "summary": "Mahindra will increase car prices by up to 3.5% starting January 2027, citing rising commodity costs as the primary reason for the hike.",
-      "summaryEn": "Mahindra will increase car prices by up to 3.5% starting January 2027, citing rising commodity costs as the primary reason for the hike.",
-      "body": "Heads up if you're eyeing a Mahindra: starting January 2027, prices for all its petrol, diesel, and electric vehicles are going up by as much as 3.5%. On average, expect about a 1.5% increase.\nMahindra says rising commodity costs are behind this move...",
-      "bodyEn": "Heads up if you're eyeing a Mahindra: starting January 2027, prices for all its petrol, diesel, and electric vehicles are going up by as much as 3.5%. On average, expect about a 1.5% increase.\nMahindra says rising commodity costs are behind this move..."
-    },
-    {
-      "id": "live-1796573334204-8",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-03",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-and-diesel-prices-today-december-3-how-much-does-fuel-cost-in-delhi-mumbai-bengaluru-11796260484878.html",
-      "isLive": true,
-      "title": "Petrol and diesel prices today, December 3: How much does fuel cost in Delhi, Mumbai, Bengaluru?",
-      "titleEn": "Petrol and diesel prices today, December 3: How much does fuel cost in Delhi, Mumbai, Bengaluru?",
-      "summary": "Petrol and diesel prices, which were hiked by about ₹7.50 a litre each in May, remained unchanged.",
-      "summaryEn": "Petrol and diesel prices, which were hiked by about ₹7.50 a litre each in May, remained unchanged.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
-    },
-    {
-      "id": "live-1796573334204-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-02",
-      "source": "EUROPE SAYS",
-      "featured": false,
-      "url": "https://www.europesays.com/3416794/",
-      "isLive": true,
-      "title": "Australia’s inflation battle: Why households and businesses are still paying the price",
-      "titleEn": "Australia’s inflation battle: Why households and businesses are still paying the price",
-      "summary": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against",
-      "summaryEn": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against",
-      "body": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against inflation continue to place enormous pressure on the Australian economy. Could a change in ...",
-      "bodyEn": "Falling petrol prices offer some relief, but persistent diesel costs, expensive housing, energy bills and the consequences of the Reserve Bank’s fight against inflation continue to place enormous pressure on the Australian economy. Could a change in ..."
     }
   ]
 }
