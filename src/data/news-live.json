@@ -1,14 +1,31 @@
 {
-  "lastUpdated": "2026-12-07",
+  "lastUpdated": "2026-12-08",
   "articles": [
     {
-      "id": "live-1796675461964-0",
+      "id": "live-1796757566135-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-08",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-8-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796695792217.html",
+      "isLive": true,
+      "title": "Petrol, diesel prices today, December 8: Check rates in Delhi, Mumbai, Bengaluru and other cities",
+      "titleEn": "Petrol, diesel prices today, December 8: Check rates in Delhi, Mumbai, Bengaluru and other cities",
+      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 8. Check the latest rates in Delhi, Mumbai, Bengaluru and other cities, even as global crude prices extend their decline amid ample supply concerns.",
+      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 8. Check the latest rates in Delhi, Mumbai, Bengaluru and other cities, even as global crude prices extend their decline amid ample supply concerns.",
+      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
+      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
+    },
+    {
+      "id": "live-1796757566135-1",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-07",
       "source": "NewsBytes",
-      "featured": true,
+      "featured": false,
       "url": "https://www.newsbytesapp.com/news/india/petrol-and-diesel-unchanged-in-india-since-may-rs750-hike/tldr",
       "isLive": true,
       "title": "Petrol and diesel unchanged in India since May ₹7.50 hike",
@@ -19,7 +36,7 @@
       "bodyEn": "Petrol and diesel prices have not budged on Monday across major cities, even though global oil markets have been pretty up and down lately.\nNew Delhi has some of the lowest rates among major metropolitan cities. Prices have stayed the same since last..."
     },
     {
-      "id": "live-1796675461964-1",
+      "id": "live-1796757566136-2",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -36,7 +53,7 @@
       "bodyEn": "Petrol and diesel prices remained largely unchanged across major Indian cities on Monday (December 7), despite crude oil prices declining for a third consecutive session amid the ongoing conflict in the Middle East.\nWhile retail auto fuel prices have..."
     },
     {
-      "id": "live-1796675461964-2",
+      "id": "live-1796757566136-3",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -53,7 +70,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1796675461964-3",
+      "id": "live-1796757566136-4",
       "flag": "🇸🇦",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -70,7 +87,7 @@
       "bodyEn": "Petrol and diesel prices in India held steady on Sunday, December 6, even as global crude markets remain on edge over the US–Iran war and the closure of the Strait of Hormuz.\nWhile retail auto fuel rates have not budged since the ₹7.50-per-litre hike..."
     },
     {
-      "id": "live-1796675461964-4",
+      "id": "live-1796757566136-5",
       "flag": "🇸🇦",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +104,7 @@
       "bodyEn": "State-owned Saudi Aramco has reduced the January selling price of its flagship Arab Light crude by $1 per barrel, taking it to a discount of $8 against the regional benchmark. However, traders and refiners had expected a steeper reduction of $5 per b..."
     },
     {
-      "id": "live-1796675461965-5",
+      "id": "live-1796757566136-6",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +121,7 @@
       "bodyEn": "Petrolprices.com gets its information directly from garages and from users.\nCheapest unleaded around Darlington\nAsda Darlington Automat – 147.7p\nSainsbury's Darlington – 147.9p\nMorrisons Darlington – 147.9p\nMorrisons Morton Park – 147.9p\nShell Haught..."
     },
     {
-      "id": "live-1796675461965-6",
+      "id": "live-1796757566136-7",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -121,7 +138,7 @@
       "bodyEn": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w..."
     },
     {
-      "id": "live-1796675461965-7",
+      "id": "live-1796757566136-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -138,7 +155,7 @@
       "bodyEn": "Petrol prices have plunged by a record amount, but drivers could save even more by finding the cheapest filling stations in their local area. Petrol prices fell by a record 16p per litre in November, marking the sharpest single-month drop since 2000,..."
     },
     {
-      "id": "live-1796675461965-8",
+      "id": "live-1796757566136-9",
       "flag": "🇮🇷",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -153,23 +170,6 @@
       "summaryEn": "The three OMCs — Indian Oil Corporation, Bharat Petroleum Corporation and Hindustan Petroleum Corporation — have incurred significant losses from selling petrol, diesel and liquefied petroleum gas (LPG) below market prices since February 28, when the US-Iran war broke out.",
       "body": "Borrowings of state-run oil marketing companies (OMCs) are expected to nearly double to around Rs 3 lakh crore by the end of March 2027, as mounting under-recoveries on petrol, diesel and cooking gas sales increasingly squeeze their cash flows, a sen...",
       "bodyEn": "Borrowings of state-run oil marketing companies (OMCs) are expected to nearly double to around Rs 3 lakh crore by the end of March 2027, as mounting under-recoveries on petrol, diesel and cooking gas sales increasingly squeeze their cash flows, a sen..."
-    },
-    {
-      "id": "live-1796675461965-9",
-      "flag": "🇪🇺",
-      "category": "Европа",
-      "categoryEn": "Europe",
-      "date": "2026-12-03",
-      "source": "Proto Thema",
-      "featured": false,
-      "url": "https://en.protothema.gr/2026/12/03/pm-tells-president-greece-to-maintain-fuel-subsidies-and-offer-natural-gas-support-to-households-and-small-businesses/",
-      "isLive": true,
-      "title": "PM tells President Greece to maintain fuel subsidies and offer natural gas support to households and small businesses",
-      "titleEn": "PM tells President Greece to maintain fuel subsidies and offer natural gas support to households and small businesses",
-      "summary": "Greece will maintain petrol and diesel subsidies and extend support to households and small businesses that rely on natural gas, while the prime minister called for changes to how Europe sets electricity prices",
-      "summaryEn": "Greece will maintain petrol and diesel subsidies and extend support to households and small businesses that rely on natural gas, while the prime minister called for changes to how Europe sets electricity prices",
-      "body": "Greece will keep its petrol and diesel subsidies in place, Prime Minister Kyriakos Mitsotakis told President Konstantinos Tasoulas at their regular monthly meeting. He said tackling inflation and the cost of living remained the government’s top prior...",
-      "bodyEn": "Greece will keep its petrol and diesel subsidies in place, Prime Minister Kyriakos Mitsotakis told President Konstantinos Tasoulas at their regular monthly meeting. He said tackling inflation and the cost of living remained the government’s top prior..."
     }
   ]
 }
