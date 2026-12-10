@@ -1,14 +1,31 @@
 {
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "articles": [
     {
-      "id": "live-1796853945808-0",
+      "id": "live-1796946315422-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-10",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-10-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796867873179.html",
+      "isLive": true,
+      "title": "Petrol, diesel prices today, December 10: Check rates in Delhi, Mumbai, Bengaluru and other cities",
+      "titleEn": "Petrol, diesel prices today, December 10: Check rates in Delhi, Mumbai, Bengaluru and other cities",
+      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 10. Check the latest fuel rates in Delhi, Mumbai, Chennai, Bengaluru and other cities as global crude oil prices remain under pressure.",
+      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 10. Check the latest fuel rates in Delhi, Mumbai, Chennai, Bengaluru and other cities as global crude oil prices remain under pressure.",
+      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
+      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
+    },
+    {
+      "id": "live-1796946315422-1",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-09",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-9-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796780469345.html",
       "isLive": true,
       "title": "Petrol, diesel prices today, December 9: Check rates in Delhi, Mumbai, Bengaluru and other cities",
@@ -19,7 +36,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1796853945808-1",
+      "id": "live-1796946315422-2",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -36,7 +53,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1796853945808-2",
+      "id": "live-1796946315422-3",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -53,7 +70,7 @@
       "bodyEn": "Petrol and diesel prices have not budged on Monday across major cities, even though global oil markets have been pretty up and down lately.\nNew Delhi has some of the lowest rates among major metropolitan cities. Prices have stayed the same since last..."
     },
     {
-      "id": "live-1796853945808-3",
+      "id": "live-1796946315422-4",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -70,7 +87,7 @@
       "bodyEn": "Petrol and diesel prices remained largely unchanged across major Indian cities on Monday (December 7), despite crude oil prices declining for a third consecutive session amid the ongoing conflict in the Middle East.\nWhile retail auto fuel prices have..."
     },
     {
-      "id": "live-1796853945808-4",
+      "id": "live-1796946315422-5",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -87,7 +104,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1796853945808-5",
+      "id": "live-1796946315422-6",
       "flag": "🇸🇦",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +121,7 @@
       "bodyEn": "Petrol and diesel prices in India held steady on Sunday, December 6, even as global crude markets remain on edge over the US–Iran war and the closure of the Strait of Hormuz.\nWhile retail auto fuel rates have not budged since the ₹7.50-per-litre hike..."
     },
     {
-      "id": "live-1796853945808-6",
+      "id": "live-1796946315422-7",
       "flag": "🇸🇦",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -121,7 +138,7 @@
       "bodyEn": "State-owned Saudi Aramco has reduced the January selling price of its flagship Arab Light crude by $1 per barrel, taking it to a discount of $8 against the regional benchmark. However, traders and refiners had expected a steeper reduction of $5 per b..."
     },
     {
-      "id": "live-1796853945809-7",
+      "id": "live-1796946315422-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -138,7 +155,7 @@
       "bodyEn": "Petrolprices.com gets its information directly from garages and from users.\nCheapest unleaded around Darlington\nAsda Darlington Automat – 147.7p\nSainsbury's Darlington – 147.9p\nMorrisons Darlington – 147.9p\nMorrisons Morton Park – 147.9p\nShell Haught..."
     },
     {
-      "id": "live-1796853945809-8",
+      "id": "live-1796946315422-9",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -153,23 +170,6 @@
       "summaryEn": "Petrol prices were unchanged in most listed cities on December 5, while Chennai recorded a two-paise drop. Diesel prices held steady across all 14 cities. CNG rose by ₹2 per kg in Chennai and Mathura.",
       "body": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w...",
       "bodyEn": "Sounak Mukhopadhyay\nSounak Mukhopadhyay covers trending news, sports and entertainment for LiveMint. His reporting focuses on fast-moving stories, box office performance, digital culture and major cricket developments. He combines real-time updates w..."
-    },
-    {
-      "id": "live-1796853945809-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-04",
-      "source": "Daily Express",
-      "featured": false,
-      "url": "https://www.express.co.uk/travel/articles/2271732/cheapest-petrol-diesel-prices-postcode",
-      "isLive": true,
-      "title": "Cheapest petrol and diesel prices near you revealed - check postcode",
-      "titleEn": "Cheapest petrol and diesel prices near you revealed - check postcode",
-      "summary": "Find out where the cheapest petrol station is in your area.",
-      "summaryEn": "Find out where the cheapest petrol station is in your area.",
-      "body": "Petrol prices have plunged by a record amount, but drivers could save even more by finding the cheapest filling stations in their local area. Petrol prices fell by a record 16p per litre in November, marking the sharpest single-month drop since 2000,...",
-      "bodyEn": "Petrol prices have plunged by a record amount, but drivers could save even more by finding the cheapest filling stations in their local area. Petrol prices fell by a record 16p per litre in November, marking the sharpest single-month drop since 2000,..."
     }
   ]
 }
