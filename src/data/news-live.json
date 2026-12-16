@@ -2,13 +2,30 @@
   "lastUpdated": "2026-12-16",
   "articles": [
     {
-      "id": "live-1797389308019-0",
+      "id": "live-1797443224545-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-16",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/fuel-prices-today-check-how-much-petrol-diesel-cost-across-major-cities-on-december-16-full-list-11797383244139.html",
+      "isLive": true,
+      "title": "Fuel prices today: Check how much petrol, diesel cost across major cities on December 16",
+      "titleEn": "Fuel prices today: Check how much petrol, diesel cost across major cities on December 16",
+      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 16. Meanwhile, global oil prices hovered near a four-month low as resilient Persian Gulf exports and subdued market activity offset concerns over attacks on tankers and energy infrastructure.",
+      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 16. Meanwhile, global oil prices hovered near a four-month low as resilient Persian Gulf exports and subdued market activity offset concerns over attacks on tankers and energy infrastructure.",
+      "body": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern...",
+      "bodyEn": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern..."
+    },
+    {
+      "id": "live-1797443224545-1",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-15",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-15-latest-rates-in-delhi-mumbai-bengaluru-and-other-cities-11797298194248.html",
       "isLive": true,
       "title": "Petrol, diesel prices today, December 15: Latest rates in Delhi, Mumbai, Bengaluru and other cities",
@@ -19,7 +36,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797389308019-1",
+      "id": "live-1797443224545-2",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +53,7 @@
       "bodyEn": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over the past month.\nThe latest AA Ireland fuel price survey for December, as reported by the Iri..."
     },
     {
-      "id": "live-1797389308019-2",
+      "id": "live-1797443224546-3",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +70,7 @@
       "bodyEn": "Motorists living in rural areas are “paying more” for fuel than those living in built-up towns and cities, according to a car expert. Matt Crole-Rees, motoring expert at Confused.com car insurance, has warned that petrol and diesel prices can massive..."
     },
     {
-      "id": "live-1797389308019-3",
+      "id": "live-1797443224546-4",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -70,7 +87,7 @@
       "bodyEn": "Fuel prices fell sharply in December\nPetrol and diesel pump prices dropped sharply in December, new figures have shown.\nAA Ireland's latest fuel price analysis showed petrol averaged €1.72 per litre in December, down 23.7 cents from November's averag..."
     },
     {
-      "id": "live-1797389308019-4",
+      "id": "live-1797443224546-5",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -87,7 +104,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797389308019-5",
+      "id": "live-1797443224546-6",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -104,7 +121,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797389308019-6",
+      "id": "live-1797443224546-7",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -121,7 +138,7 @@
       "bodyEn": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country’s competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can.\nChancellor John Heal..."
     },
     {
-      "id": "live-1797389308019-7",
+      "id": "live-1797443224546-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -138,7 +155,7 @@
       "bodyEn": "The supplied figures were last updated between December 1 and December 11 and may have changed since then.\nPetrolPrices.com says its fuel prices come from sources including stations, while users can confirm or update them.\nCheapest Unleaded Around Da..."
     },
     {
-      "id": "live-1797389308019-8",
+      "id": "live-1797443224546-9",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -151,23 +168,6 @@
       "titleEn": "Petrol, diesel prices today, December 10: Check rates in Delhi, Mumbai, Bengaluru and other cities",
       "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 10. Check the latest fuel rates in Delhi, Mumbai, Chennai, Bengaluru and other cities as global crude oil prices remain under pressure.",
       "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 10. Check the latest fuel rates in Delhi, Mumbai, Chennai, Bengaluru and other cities as global crude oil prices remain under pressure.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
-    },
-    {
-      "id": "live-1797389308019-9",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-09",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-9-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796780469345.html",
-      "isLive": true,
-      "title": "Petrol, diesel prices today, December 9: Check rates in Delhi, Mumbai, Bengaluru and other cities",
-      "titleEn": "Petrol, diesel prices today, December 9: Check rates in Delhi, Mumbai, Bengaluru and other cities",
-      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 9. Meanwhile, Karnataka has urged the Centre to ensure the availability of E10, E20 and ethanol-free petrol amid concerns over vehicle compatibility and the implementation of the ethanol-blending policy.",
-      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 9. Meanwhile, Karnataka has urged the Centre to ensure the availability of E10, E20 and ethanol-free petrol amid concerns over vehicle compatibility and the implementation of the ethanol-blending policy.",
       "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     }
