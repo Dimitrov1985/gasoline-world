@@ -1,14 +1,48 @@
 {
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-17",
   "articles": [
     {
-      "id": "live-1797443224545-0",
+      "id": "live-1797515928894-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-17",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-17-check-rates-in-delhi-mumbai-noida-and-other-cities-11797470187813.html",
+      "isLive": true,
+      "title": "Petrol, diesel prices today, December 17: Check rates in Delhi, Mumbai, Noida and other cities",
+      "titleEn": "Petrol, diesel prices today, December 17: Check rates in Delhi, Mumbai, Noida and other cities",
+      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 17. Meanwhile, India's crude oil imports fell 16% month-on-month in November to 19.65 million tonnes, the lowest level since August, government data showed.",
+      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 17. Meanwhile, India's crude oil imports fell 16% month-on-month in November to 19.65 million tonnes, the lowest level since August, government data showed.",
+      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
+      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
+    },
+    {
+      "id": "live-1797515928894-1",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-16",
+      "source": "The Nation",
+      "featured": false,
+      "url": "https://www.nation.com.pk/16-Dec-2026/petrol-price-cut-rs-5-diesel-rs-4-per-litre-latest-revision",
+      "isLive": true,
+      "title": "Petrol price cut by Rs 5, diesel by Rs 4 per litre in latest revision",
+      "titleEn": "Petrol price cut by Rs 5, diesel by Rs 4 per litre in latest revision",
+      "summary": "The federal government has reduced petrol and high-speed diesel (HSD) prices, bringing the rates to Rs306 and Rs315 per litre, respectively, effective Thursday, December",
+      "summaryEn": "The federal government has reduced petrol and high-speed diesel (HSD) prices, bringing the rates to Rs306 and Rs315 per litre, respectively, effective Thursday, December",
+      "body": "The federal government has reduced petrol and high-speed diesel (HSD) prices, bringing the rates to Rs306 and Rs315 per litre, respectively, effective Thursday, December 17.\nAccording to a notification issued by the Oil and Gas Regulatory Authority (...",
+      "bodyEn": "The federal government has reduced petrol and high-speed diesel (HSD) prices, bringing the rates to Rs306 and Rs315 per litre, respectively, effective Thursday, December 17.\nAccording to a notification issued by the Oil and Gas Regulatory Authority (..."
+    },
+    {
+      "id": "live-1797515928894-2",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-16",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/fuel-prices-today-check-how-much-petrol-diesel-cost-across-major-cities-on-december-16-full-list-11797383244139.html",
       "isLive": true,
       "title": "Fuel prices today: Check how much petrol, diesel cost across major cities on December 16",
@@ -19,7 +53,7 @@
       "bodyEn": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern..."
     },
     {
-      "id": "live-1797443224545-1",
+      "id": "live-1797515928894-3",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -36,7 +70,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797443224545-2",
+      "id": "live-1797515928894-4",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +87,7 @@
       "bodyEn": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over the past month.\nThe latest AA Ireland fuel price survey for December, as reported by the Iri..."
     },
     {
-      "id": "live-1797443224546-3",
+      "id": "live-1797515928894-5",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -70,7 +104,7 @@
       "bodyEn": "Motorists living in rural areas are “paying more” for fuel than those living in built-up towns and cities, according to a car expert. Matt Crole-Rees, motoring expert at Confused.com car insurance, has warned that petrol and diesel prices can massive..."
     },
     {
-      "id": "live-1797443224546-4",
+      "id": "live-1797515928894-6",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +121,7 @@
       "bodyEn": "Fuel prices fell sharply in December\nPetrol and diesel pump prices dropped sharply in December, new figures have shown.\nAA Ireland's latest fuel price analysis showed petrol averaged €1.72 per litre in December, down 23.7 cents from November's averag..."
     },
     {
-      "id": "live-1797443224546-5",
+      "id": "live-1797515928894-7",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -104,7 +138,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797443224546-6",
+      "id": "live-1797515928894-8",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -121,7 +155,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797443224546-7",
+      "id": "live-1797515928894-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -136,40 +170,6 @@
       "summaryEn": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country's competition watchdog found that margins have increased and some",
       "body": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country’s competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can.\nChancellor John Heal...",
       "bodyEn": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country’s competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can.\nChancellor John Heal..."
-    },
-    {
-      "id": "live-1797443224546-8",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-12",
-      "source": "Northern Echo",
-      "featured": false,
-      "url": "https://www.thenorthernecho.co.uk/news/26810004.darlingtons-cheapest-petrol-diesel-prices-weekend/",
-      "isLive": true,
-      "title": "Darlington's cheapest petrol and diesel prices this weekend",
-      "titleEn": "Darlington's cheapest petrol and diesel prices this weekend",
-      "summary": "Drivers looking for cheaper petrol or diesel in and around Darlington can compare the prices in these lists.",
-      "summaryEn": "Drivers looking for cheaper petrol or diesel in and around Darlington can compare the prices in these lists.",
-      "body": "The supplied figures were last updated between December 1 and December 11 and may have changed since then.\nPetrolPrices.com says its fuel prices come from sources including stations, while users can confirm or update them.\nCheapest Unleaded Around Da...",
-      "bodyEn": "The supplied figures were last updated between December 1 and December 11 and may have changed since then.\nPetrolPrices.com says its fuel prices come from sources including stations, while users can confirm or update them.\nCheapest Unleaded Around Da..."
-    },
-    {
-      "id": "live-1797443224546-9",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-10",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-10-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11796867873179.html",
-      "isLive": true,
-      "title": "Petrol, diesel prices today, December 10: Check rates in Delhi, Mumbai, Bengaluru and other cities",
-      "titleEn": "Petrol, diesel prices today, December 10: Check rates in Delhi, Mumbai, Bengaluru and other cities",
-      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 10. Check the latest fuel rates in Delhi, Mumbai, Chennai, Bengaluru and other cities as global crude oil prices remain under pressure.",
-      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 10. Check the latest fuel rates in Delhi, Mumbai, Chennai, Bengaluru and other cities as global crude oil prices remain under pressure.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     }
   ]
 }
