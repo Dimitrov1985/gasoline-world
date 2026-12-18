@@ -1,14 +1,65 @@
 {
-  "lastUpdated": "2026-12-17",
+  "lastUpdated": "2026-12-18",
   "articles": [
     {
-      "id": "live-1797515928894-0",
+      "id": "live-1797601154748-0",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-17",
+      "source": "The New Zealand Herald",
+      "featured": true,
+      "url": "https://www.nzherald.co.nz/business/economy/inflation/petrol-and-diesel-prices-fall-in-november-as-food-prices-rise-32/3IV5ASLUJNDTVL42EQEYYCZWUY/",
+      "isLive": true,
+      "title": "Petrol and diesel prices fall in November as food prices rise 3.2%",
+      "titleEn": "Petrol and diesel prices fall in November as food prices rise 3.2%",
+      "summary": "Food prices lifted slightly in the year to November 2026, with increases across nearly every category, but fuel and domestic airfares declined after a recent...",
+      "summaryEn": "Food prices lifted slightly in the year to November 2026, with increases across nearly every category, but fuel and domestic airfares declined after a recent...",
+      "body": "In the year ended November 2026, prices rose for onions, potatoes, ground coffee and takeaway hamburgers.\nStats NZ prices and deflators spokeswoman Nicola Growden said onion prices had increased by more than 150% in the year ended November 2026.\n“In ...",
+      "bodyEn": "In the year ended November 2026, prices rose for onions, potatoes, ground coffee and takeaway hamburgers.\nStats NZ prices and deflators spokeswoman Nicola Growden said onion prices had increased by more than 150% in the year ended November 2026.\n“In ..."
+    },
+    {
+      "id": "live-1797601154749-1",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-17",
+      "source": "The Nation",
+      "featured": false,
+      "url": "https://www.nation.com.pk/17-Dec-2026/petrol-price-reduced-rs-5-diesel-rs-1-per-litre-pakistan",
+      "isLive": true,
+      "title": "Petrol price reduced by Rs 5, diesel by Rs 1 per litre in Pakistan",
+      "titleEn": "Petrol price reduced by Rs 5, diesel by Rs 1 per litre in Pakistan",
+      "summary": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates",
+      "summaryEn": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates",
+      "body": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates set to take effect from midnight on December 18.\nUnder the latest notification iss...",
+      "bodyEn": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates set to take effect from midnight on December 18.\nUnder the latest notification iss..."
+    },
+    {
+      "id": "live-1797601154749-2",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-17",
+      "source": "NDTV Profit",
+      "featured": false,
+      "url": "https://www.ndtvprofit.com/business/tata-motors-cars-and-evs-get-costlier-from-january-2027-here-s-how-much-more-you-ll-pay-12477814",
+      "isLive": true,
+      "title": "Tata Motors Cars And EVs Get Costlier From January 2027. Here’s How Much More You’ll Pay",
+      "titleEn": "Tata Motors Cars And EVs Get Costlier From January 2027. Here’s How Much More You’ll Pay",
+      "summary": "Tata Motors will increase car and SUV prices by up to Rs 35,000 from January 2027. The hike will cover petrol, diesel and electric vehicles across its portfolio.",
+      "summaryEn": "Tata Motors will increase car and SUV prices by up to Rs 35,000 from January 2027. The hike will cover petrol, diesel and electric vehicles across its portfolio.",
+      "body": "Tata Motors Passenger Vehicles will increase prices across its car and SUV range from January 2027, with the revision reaching up to Rs 35,000. The increase will apply to both internal combustion engine (ICE) vehicles and electric vehicles (EVs), add...",
+      "bodyEn": "Tata Motors Passenger Vehicles will increase prices across its car and SUV range from January 2027, with the revision reaching up to Rs 35,000. The increase will apply to both internal combustion engine (ICE) vehicles and electric vehicles (EVs), add..."
+    },
+    {
+      "id": "live-1797601154749-3",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-17",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-17-check-rates-in-delhi-mumbai-noida-and-other-cities-11797470187813.html",
       "isLive": true,
       "title": "Petrol, diesel prices today, December 17: Check rates in Delhi, Mumbai, Noida and other cities",
@@ -19,7 +70,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797515928894-1",
+      "id": "live-1797601154749-4",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +87,7 @@
       "bodyEn": "The federal government has reduced petrol and high-speed diesel (HSD) prices, bringing the rates to Rs306 and Rs315 per litre, respectively, effective Thursday, December 17.\nAccording to a notification issued by the Oil and Gas Regulatory Authority (..."
     },
     {
-      "id": "live-1797515928894-2",
+      "id": "live-1797601154749-5",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -53,7 +104,7 @@
       "bodyEn": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern..."
     },
     {
-      "id": "live-1797515928894-3",
+      "id": "live-1797601154749-6",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -70,7 +121,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797515928894-4",
+      "id": "live-1797601154749-7",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +138,7 @@
       "bodyEn": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over the past month.\nThe latest AA Ireland fuel price survey for December, as reported by the Iri..."
     },
     {
-      "id": "live-1797515928894-5",
+      "id": "live-1797601154749-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +155,7 @@
       "bodyEn": "Motorists living in rural areas are “paying more” for fuel than those living in built-up towns and cities, according to a car expert. Matt Crole-Rees, motoring expert at Confused.com car insurance, has warned that petrol and diesel prices can massive..."
     },
     {
-      "id": "live-1797515928894-6",
+      "id": "live-1797601154749-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -119,57 +170,6 @@
       "summaryEn": "Fuel prices fell sharply in December",
       "body": "Fuel prices fell sharply in December\nPetrol and diesel pump prices dropped sharply in December, new figures have shown.\nAA Ireland's latest fuel price analysis showed petrol averaged €1.72 per litre in December, down 23.7 cents from November's averag...",
       "bodyEn": "Fuel prices fell sharply in December\nPetrol and diesel pump prices dropped sharply in December, new figures have shown.\nAA Ireland's latest fuel price analysis showed petrol averaged €1.72 per litre in December, down 23.7 cents from November's averag..."
-    },
-    {
-      "id": "live-1797515928894-7",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-14",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-14-check-latest-rates-in-delhi-mumbai-bengaluru-and-other-cities-11797213791585.html",
-      "isLive": true,
-      "title": "Petrol, diesel prices today, December 14: Check latest rates in Delhi, Mumbai, Bengaluru and other cities",
-      "titleEn": "Petrol, diesel prices today, December 14: Check latest rates in Delhi, Mumbai, Bengaluru and other cities",
-      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 14. Check the latest rates in Delhi, Mumbai, Bengaluru, Chennai, Kolkata and other cities as international crude oil prices recover from four-month lows.",
-      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 14. Check the latest rates in Delhi, Mumbai, Bengaluru, Chennai, Kolkata and other cities as international crude oil prices recover from four-month lows.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
-    },
-    {
-      "id": "live-1797515928894-8",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-13",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-13-check-rates-in-delhi-mumbai-bengaluru-and-other-cities-11797126558088.html",
-      "isLive": true,
-      "title": "Petrol, diesel prices today, December 13: Check rates in Delhi, Mumbai, Bengaluru and other cities",
-      "titleEn": "Petrol, diesel prices today, December 13: Check rates in Delhi, Mumbai, Bengaluru and other cities",
-      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 13. Check the latest fuel rates in Delhi, Mumbai, Bengaluru, Chennai, Kolkata and other cities.",
-      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 13. Check the latest fuel rates in Delhi, Mumbai, Bengaluru, Chennai, Kolkata and other cities.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
-    },
-    {
-      "id": "live-1797515928894-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-12",
-      "source": "EUROPE SAYS",
-      "featured": false,
-      "url": "https://www.europesays.com/3439235/",
-      "isLive": true,
-      "title": "U.S. Oil Drilling Inches Up Just as Prices Crash",
-      "titleEn": "U.S. Oil Drilling Inches Up Just as Prices Crash",
-      "summary": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country's competition watchdog found that margins have increased and some",
-      "summaryEn": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country's competition watchdog found that margins have increased and some",
-      "body": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country’s competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can.\nChancellor John Heal...",
-      "bodyEn": "UK fuel retailers are facing demands to lower petrol and diesel prices after the country’s competition watchdog found that margins have increased and some stations are charging motorists considerably more simply because they can.\nChancellor John Heal..."
     }
   ]
 }
