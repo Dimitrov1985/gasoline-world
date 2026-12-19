@@ -1,14 +1,31 @@
 {
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-19",
   "articles": [
     {
-      "id": "live-1797601154748-0",
+      "id": "live-1797685021436-0",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-18",
+      "source": "Free Press Journal",
+      "featured": true,
+      "url": "https://www.freepressjournal.in/business/govt-slashes-diesel-export-duty-from-8-to-050-per-litre-removes-levy-on-atf",
+      "isLive": true,
+      "title": "Govt Slashes Diesel Export Duty From ₹8 To ₹0.50 Per Litre, Removes Levy On ATF",
+      "titleEn": "Govt Slashes Diesel Export Duty From ₹8 To ₹0.50 Per Litre, Removes Levy On ATF",
+      "summary": "The government has reduced diesel export duty from ₹8 to ₹0.50 per litre and scrapped the ₹7.50 per litre levy on aviation turbine fuel. Petrol export duty remains unchanged at zero. The revised duties are expected to benefit petroleum refiners and exporters without affecting domestic retail prices of these fuels",
+      "summaryEn": "The government has reduced diesel export duty from ₹8 to ₹0.50 per litre and scrapped the ₹7.50 per litre levy on aviation turbine fuel. Petrol export duty remains unchanged at zero. The revised duties are expected to benefit petroleum refiners and exporters without affecting domestic retail prices of these fuels",
+      "body": "The government has announced a significant reduction in export duties on petroleum products, providing relief to domestic refiners and fuel exporters.\nThe export duty on diesel has been slashed from ₹8 per litre to ₹0.50 per litre, while the levy on ...",
+      "bodyEn": "The government has announced a significant reduction in export duties on petroleum products, providing relief to domestic refiners and fuel exporters.\nThe export duty on diesel has been slashed from ₹8 per litre to ₹0.50 per litre, while the levy on ..."
+    },
+    {
+      "id": "live-1797685021436-1",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
       "date": "2026-12-17",
       "source": "The New Zealand Herald",
-      "featured": true,
+      "featured": false,
       "url": "https://www.nzherald.co.nz/business/economy/inflation/petrol-and-diesel-prices-fall-in-november-as-food-prices-rise-32/3IV5ASLUJNDTVL42EQEYYCZWUY/",
       "isLive": true,
       "title": "Petrol and diesel prices fall in November as food prices rise 3.2%",
@@ -19,7 +36,7 @@
       "bodyEn": "In the year ended November 2026, prices rose for onions, potatoes, ground coffee and takeaway hamburgers.\nStats NZ prices and deflators spokeswoman Nicola Growden said onion prices had increased by more than 150% in the year ended November 2026.\n“In ..."
     },
     {
-      "id": "live-1797601154749-1",
+      "id": "live-1797685021436-2",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +53,7 @@
       "bodyEn": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates set to take effect from midnight on December 18.\nUnder the latest notification iss..."
     },
     {
-      "id": "live-1797601154749-2",
+      "id": "live-1797685021436-3",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +70,7 @@
       "bodyEn": "Tata Motors Passenger Vehicles will increase prices across its car and SUV range from January 2027, with the revision reaching up to Rs 35,000. The increase will apply to both internal combustion engine (ICE) vehicles and electric vehicles (EVs), add..."
     },
     {
-      "id": "live-1797601154749-3",
+      "id": "live-1797685021436-4",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -70,7 +87,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797601154749-4",
+      "id": "live-1797685021436-5",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +104,7 @@
       "bodyEn": "The federal government has reduced petrol and high-speed diesel (HSD) prices, bringing the rates to Rs306 and Rs315 per litre, respectively, effective Thursday, December 17.\nAccording to a notification issued by the Oil and Gas Regulatory Authority (..."
     },
     {
-      "id": "live-1797601154749-5",
+      "id": "live-1797685021436-6",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -104,7 +121,7 @@
       "bodyEn": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern..."
     },
     {
-      "id": "live-1797601154749-6",
+      "id": "live-1797685021436-7",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -121,7 +138,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797601154749-7",
+      "id": "live-1797685021436-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -138,7 +155,7 @@
       "bodyEn": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over the past month.\nThe latest AA Ireland fuel price survey for December, as reported by the Iri..."
     },
     {
-      "id": "live-1797601154749-8",
+      "id": "live-1797685021436-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -153,23 +170,6 @@
       "summaryEn": "EXCLUSIVE: Drivers living in the countryside could be paying more to fill up their cars and stay on the road in a major blow.",
       "body": "Motorists living in rural areas are “paying more” for fuel than those living in built-up towns and cities, according to a car expert. Matt Crole-Rees, motoring expert at Confused.com car insurance, has warned that petrol and diesel prices can massive...",
       "bodyEn": "Motorists living in rural areas are “paying more” for fuel than those living in built-up towns and cities, according to a car expert. Matt Crole-Rees, motoring expert at Confused.com car insurance, has warned that petrol and diesel prices can massive..."
-    },
-    {
-      "id": "live-1797601154749-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-14",
-      "source": "Irish Mirror",
-      "featured": false,
-      "url": "https://www.irishmirror.ie/news/irish-news/petrol-diesel-prices-drop-december-37974855",
-      "isLive": true,
-      "title": "Petrol and diesel pump prices down in December, new figures show",
-      "titleEn": "Petrol and diesel pump prices down in December, new figures show",
-      "summary": "Fuel prices fell sharply in December",
-      "summaryEn": "Fuel prices fell sharply in December",
-      "body": "Fuel prices fell sharply in December\nPetrol and diesel pump prices dropped sharply in December, new figures have shown.\nAA Ireland's latest fuel price analysis showed petrol averaged €1.72 per litre in December, down 23.7 cents from November's averag...",
-      "bodyEn": "Fuel prices fell sharply in December\nPetrol and diesel pump prices dropped sharply in December, new figures have shown.\nAA Ireland's latest fuel price analysis showed petrol averaged €1.72 per litre in December, down 23.7 cents from November's averag..."
     }
   ]
 }
