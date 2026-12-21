@@ -1,14 +1,48 @@
 {
-  "lastUpdated": "2026-12-20",
+  "lastUpdated": "2026-12-21",
   "articles": [
     {
-      "id": "live-1797771772394-0",
+      "id": "live-1797871160341-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-21",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-21-check-latest-rates-in-delhi-mumbai-noida-and-other-cities-11797819117005.html",
+      "isLive": true,
+      "title": "Petrol, diesel prices today, December 21: Check latest rates in Delhi, Mumbai, Noida and other cities",
+      "titleEn": "Petrol, diesel prices today, December 21: Check latest rates in Delhi, Mumbai, Noida and other cities",
+      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 21. Check the latest rates in Delhi, Mumbai, Noida, Bengaluru, Chennai and other cities, along with the latest developments in India's crude oil imports.",
+      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 21. Check the latest rates in Delhi, Mumbai, Noida, Bengaluru, Chennai and other cities, along with the latest developments in India's crude oil imports.",
+      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
+      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
+    },
+    {
+      "id": "live-1797871160341-1",
+      "flag": "📰",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-20",
+      "source": "Daily Express",
+      "featured": false,
+      "url": "https://www.express.co.uk/life-style/cars/2274943/petrol-diesel-fuel-warning-december",
+      "isLive": true,
+      "title": "Petrol and diesel owners sent December 24 fuel deadline",
+      "titleEn": "Petrol and diesel owners sent December 24 fuel deadline",
+      "summary": "EXCLUSIVE: Petrol and diesel owners have been told to expect one thing at fuel pumps from next week as drivers continue to benefit from falling prices.",
+      "summaryEn": "EXCLUSIVE: Petrol and diesel owners have been told to expect one thing at fuel pumps from next week as drivers continue to benefit from falling prices.",
+      "body": "Petrol and diesel owners face a new fuel deadline with one thing expected to happen from December 24th, according to an expert. Robert Page from the WhatsApp-based fuel comparison group priceofpetrol.com has stressed that motorists should expect “les...",
+      "bodyEn": "Petrol and diesel owners face a new fuel deadline with one thing expected to happen from December 24th, according to an expert. Robert Page from the WhatsApp-based fuel comparison group priceofpetrol.com has stressed that motorists should expect “les..."
+    },
+    {
+      "id": "live-1797871160341-2",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
       "date": "2026-12-19",
       "source": "Northern Echo",
-      "featured": true,
+      "featured": false,
       "url": "https://www.thenorthernecho.co.uk/news/26829202.darlingtons-cheapest-petrol-diesel-prices-weekend/",
       "isLive": true,
       "title": "Darlington's cheapest petrol and diesel prices this weekend",
@@ -19,7 +53,7 @@
       "bodyEn": "The cheapest unleaded price listed is 141.9p per litre, with six garages sharing that price. The cheapest diesel is 174.9p per litre, available at two listed stations. Prices in the ten listings range up to 142.9p for unleaded and 177.9p for diesel.\n..."
     },
     {
-      "id": "live-1797771772394-1",
+      "id": "live-1797871160341-3",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +70,7 @@
       "bodyEn": "The government has announced a significant reduction in export duties on petroleum products, providing relief to domestic refiners and fuel exporters.\nThe export duty on diesel has been slashed from ₹8 per litre to ₹0.50 per litre, while the levy on ..."
     },
     {
-      "id": "live-1797771772395-2",
+      "id": "live-1797871160341-4",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -53,7 +87,7 @@
       "bodyEn": "In the year ended November 2026, prices rose for onions, potatoes, ground coffee and takeaway hamburgers.\nStats NZ prices and deflators spokeswoman Nicola Growden said onion prices had increased by more than 150% in the year ended November 2026.\n“In ..."
     },
     {
-      "id": "live-1797771772395-3",
+      "id": "live-1797871160341-5",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -70,7 +104,7 @@
       "bodyEn": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates set to take effect from midnight on December 18.\nUnder the latest notification iss..."
     },
     {
-      "id": "live-1797771772395-4",
+      "id": "live-1797871160341-6",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +121,7 @@
       "bodyEn": "Tata Motors Passenger Vehicles will increase prices across its car and SUV range from January 2027, with the revision reaching up to Rs 35,000. The increase will apply to both internal combustion engine (ICE) vehicles and electric vehicles (EVs), add..."
     },
     {
-      "id": "live-1797771772395-5",
+      "id": "live-1797871160341-7",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -104,7 +138,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797771772395-6",
+      "id": "live-1797871160341-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -121,7 +155,7 @@
       "bodyEn": "The federal government has reduced petrol and high-speed diesel (HSD) prices, bringing the rates to Rs306 and Rs315 per litre, respectively, effective Thursday, December 17.\nAccording to a notification issued by the Oil and Gas Regulatory Authority (..."
     },
     {
-      "id": "live-1797771772395-7",
+      "id": "live-1797871160341-9",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -136,40 +170,6 @@
       "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 16. Meanwhile, global oil prices hovered near a four-month low as resilient Persian Gulf exports and subdued market activity offset concerns over attacks on tankers and energy infrastructure.",
       "body": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern...",
       "bodyEn": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern..."
-    },
-    {
-      "id": "live-1797771772395-8",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-15",
-      "source": "Livemint",
-      "featured": false,
-      "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-15-latest-rates-in-delhi-mumbai-bengaluru-and-other-cities-11797298194248.html",
-      "isLive": true,
-      "title": "Petrol, diesel prices today, December 15: Latest rates in Delhi, Mumbai, Bengaluru and other cities",
-      "titleEn": "Petrol, diesel prices today, December 15: Latest rates in Delhi, Mumbai, Bengaluru and other cities",
-      "summary": "Petrol and diesel prices remained unchanged across major Indian cities on December 15. Check the latest rates in Delhi, Mumbai, Bengaluru, Chennai and other cities. Meanwhile, India has secured tariff advantages for key export sectors under its proposed US trade agreement.",
-      "summaryEn": "Petrol and diesel prices remained unchanged across major Indian cities on December 15. Check the latest rates in Delhi, Mumbai, Bengaluru, Chennai and other cities. Meanwhile, India has secured tariff advantages for key export sectors under its proposed US trade agreement.",
-      "body": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ...",
-      "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
-    },
-    {
-      "id": "live-1797771772395-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-14",
-      "source": "Extra.ie",
-      "featured": false,
-      "url": "https://extra.ie/2026/12/14/news/irish-news/irish-motorists-petrol-diesel-prices-fall",
-      "isLive": true,
-      "title": "Christmas boost for Irish motorists as petrol and diesel prices fall sharply",
-      "titleEn": "Christmas boost for Irish motorists as petrol and diesel prices fall sharply",
-      "summary": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over",
-      "summaryEn": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over",
-      "body": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over the past month.\nThe latest AA Ireland fuel price survey for December, as reported by the Iri...",
-      "bodyEn": "Irish motorists are set to benefit from a significant drop in fuel prices in the run-up to Christmas, with the cost of petrol and diesel falling sharply over the past month.\nThe latest AA Ireland fuel price survey for December, as reported by the Iri..."
     }
   ]
 }
