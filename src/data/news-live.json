@@ -1,14 +1,48 @@
 {
-  "lastUpdated": "2026-12-22",
+  "lastUpdated": "2026-12-23",
   "articles": [
     {
-      "id": "live-1797950888584-0",
+      "id": "live-1798036773666-0",
+      "flag": "🇮🇳",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-22",
+      "source": "The Economic Times",
+      "featured": true,
+      "url": "https://economictimes.indiatimes.com/news/economy/finance/centre-collected-rs-3-33-lakh-crore-in-excise-on-fuel-in-fy26/articleshow/136948739.cms",
+      "isLive": true,
+      "title": "Centre collected Rs 3.33 lakh crore in excise on fuel in FY26",
+      "titleEn": "Centre collected Rs 3.33 lakh crore in excise on fuel in FY26",
+      "summary": "Petroleum excise collections rose 14 per cent to Rs 3.33 lakh crore during 2025-26 overall. This compared with Rs 2.92 lakh crore previously, while average Indian crude basket prices fell to USD 70.99 per barrel. Parliament also received current duty breakdowns, including levies on branded and unbranded petrol and diesel. The government reduced petrol and diesel excise duties by Rs 10 per litre from March 26, 2026.",
+      "summaryEn": "Petroleum excise collections rose 14 per cent to Rs 3.33 lakh crore during 2025-26 overall. This compared with Rs 2.92 lakh crore previously, while average Indian crude basket prices fell to USD 70.99 per barrel. Parliament also received current duty breakdowns, including levies on branded and unbranded petrol and diesel. The government reduced petrol and diesel excise duties by Rs 10 per litre from March 26, 2026.",
+      "body": "Synopsis\nPetroleum excise collections rose 14 per cent to Rs 3.33 lakh crore during 2025-26 overall. This compared with Rs 2.92 lakh crore previously, while average Indian crude basket prices fell to USD 70.99 per barrel. Parliament also received cur...",
+      "bodyEn": "Synopsis\nPetroleum excise collections rose 14 per cent to Rs 3.33 lakh crore during 2025-26 overall. This compared with Rs 2.92 lakh crore previously, while average Indian crude basket prices fell to USD 70.99 per barrel. Parliament also received cur..."
+    },
+    {
+      "id": "live-1798036773666-1",
+      "flag": "📰",
+      "category": "Азия",
+      "categoryEn": "Asia",
+      "date": "2026-12-22",
+      "source": "Free Press Journal",
+      "featured": false,
+      "url": "https://www.freepressjournal.in/business/state-run-omcs-lose-88153-crore-on-petrol-diesel-sales-in-eight-months-amid-elevated-crude-prices",
+      "isLive": true,
+      "title": "State-Run OMCs Lose ₹88,153 Crore On Petrol, Diesel Sales In Eight Months Amid Elevated Crude Prices",
+      "titleEn": "State-Run OMCs Lose ₹88,153 Crore On Petrol, Diesel Sales In Eight Months Amid Elevated Crude Prices",
+      "summary": "State-run oil marketing companies incurred losses of ₹88,153 crore on petrol and diesel sales between April and November, averaging ₹361 crore daily. Despite surging global crude prices amid the West Asia conflict, retail fuel prices increased marginally. The government maintained that fuel pricing decisions remain with public sector oil companies",
+      "summaryEn": "State-run oil marketing companies incurred losses of ₹88,153 crore on petrol and diesel sales between April and November, averaging ₹361 crore daily. Despite surging global crude prices amid the West Asia conflict, retail fuel prices increased marginally. The government maintained that fuel pricing decisions remain with public sector oil companies",
+      "body": "State-run oil marketing companies (OMCs) incurred losses of ₹88,153 crore on petrol and diesel sales during the first eight months of FY27 as the West Asia conflict triggered a sharp increase in international crude oil prices.\nMinister of State for P...",
+      "bodyEn": "State-run oil marketing companies (OMCs) incurred losses of ₹88,153 crore on petrol and diesel sales during the first eight months of FY27 as the West Asia conflict triggered a sharp increase in international crude oil prices.\nMinister of State for P..."
+    },
+    {
+      "id": "live-1798036773666-2",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-22",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-22-check-latest-rates-in-delhi-mumbai-noida-and-other-cities-11797904387626.html",
       "isLive": true,
       "title": "Petrol, diesel prices today, December 22: Check latest rates in Delhi, Mumbai, Noida and other cities",
@@ -19,7 +53,7 @@
       "bodyEn": "Petrol and diesel prices remained unchanged across major Indian cities on Tuesday, December 22, providing no immediate relief or additional burden to vehicle owners. Retail fuel rates continued at their existing levels in New Delhi, Mumbai, Kolkata, ..."
     },
     {
-      "id": "live-1797950888584-1",
+      "id": "live-1798036773667-3",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -36,7 +70,7 @@
       "bodyEn": "The companies raised retail prices only marginally despite the losses in the first eight months of FY27, minister of state for petroleum and natural gas Suresh Gopi said in a written reply to the Rajya Sabha.\nThe average price of India’s crude basket..."
     },
     {
-      "id": "live-1797950888584-2",
+      "id": "live-1798036773667-4",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -53,7 +87,7 @@
       "bodyEn": "New Delhi: Public-sector oil marketing companies (OMCs) incurred losses amounting to Rs 88,153 crore on the sale of petrol and diesel between April and November 2026, as the West Asia conflict sent international crude oil prices soaring while domesti..."
     },
     {
-      "id": "live-1797950888585-3",
+      "id": "live-1798036773667-5",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -70,7 +104,7 @@
       "bodyEn": "Synopsis\nCrisil expects Indian oil marketing companies' operating profitability to rebound next fiscal as crude prices ease. Marketing margins could recover to $13-15 per barrel, while refining margins are expected to moderate from current levels. OM..."
     },
     {
-      "id": "live-1797950888585-4",
+      "id": "live-1798036773667-6",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -87,7 +121,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1797950888585-5",
+      "id": "live-1798036773667-7",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +138,7 @@
       "bodyEn": "Petrol and diesel owners face a new fuel deadline with one thing expected to happen from December 24th, according to an expert. Robert Page from the WhatsApp-based fuel comparison group priceofpetrol.com has stressed that motorists should expect “les..."
     },
     {
-      "id": "live-1797950888585-6",
+      "id": "live-1798036773667-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -121,7 +155,7 @@
       "bodyEn": "The cheapest unleaded price listed is 141.9p per litre, with six garages sharing that price. The cheapest diesel is 174.9p per litre, available at two listed stations. Prices in the ten listings range up to 142.9p for unleaded and 177.9p for diesel.\n..."
     },
     {
-      "id": "live-1797950888585-7",
+      "id": "live-1798036773667-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -136,40 +170,6 @@
       "summaryEn": "The government has reduced diesel export duty from ₹8 to ₹0.50 per litre and scrapped the ₹7.50 per litre levy on aviation turbine fuel. Petrol export duty remains unchanged at zero. The revised duties are expected to benefit petroleum refiners and exporters without affecting domestic retail prices of these fuels",
       "body": "The government has announced a significant reduction in export duties on petroleum products, providing relief to domestic refiners and fuel exporters.\nThe export duty on diesel has been slashed from ₹8 per litre to ₹0.50 per litre, while the levy on ...",
       "bodyEn": "The government has announced a significant reduction in export duties on petroleum products, providing relief to domestic refiners and fuel exporters.\nThe export duty on diesel has been slashed from ₹8 per litre to ₹0.50 per litre, while the levy on ..."
-    },
-    {
-      "id": "live-1797950888585-8",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-17",
-      "source": "The New Zealand Herald",
-      "featured": false,
-      "url": "https://www.nzherald.co.nz/business/economy/inflation/petrol-and-diesel-prices-fall-in-november-as-food-prices-rise-32/3IV5ASLUJNDTVL42EQEYYCZWUY/",
-      "isLive": true,
-      "title": "Petrol and diesel prices fall in November as food prices rise 3.2%",
-      "titleEn": "Petrol and diesel prices fall in November as food prices rise 3.2%",
-      "summary": "Food prices lifted slightly in the year to November 2026, with increases across nearly every category, but fuel and domestic airfares declined after a recent...",
-      "summaryEn": "Food prices lifted slightly in the year to November 2026, with increases across nearly every category, but fuel and domestic airfares declined after a recent...",
-      "body": "In the year ended November 2026, prices rose for onions, potatoes, ground coffee and takeaway hamburgers.\nStats NZ prices and deflators spokeswoman Nicola Growden said onion prices had increased by more than 150% in the year ended November 2026.\n“In ...",
-      "bodyEn": "In the year ended November 2026, prices rose for onions, potatoes, ground coffee and takeaway hamburgers.\nStats NZ prices and deflators spokeswoman Nicola Growden said onion prices had increased by more than 150% in the year ended November 2026.\n“In ..."
-    },
-    {
-      "id": "live-1797950888585-9",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-17",
-      "source": "The Nation",
-      "featured": false,
-      "url": "https://www.nation.com.pk/17-Dec-2026/petrol-price-reduced-rs-5-diesel-rs-1-per-litre-pakistan",
-      "isLive": true,
-      "title": "Petrol price reduced by Rs 5, diesel by Rs 1 per litre in Pakistan",
-      "titleEn": "Petrol price reduced by Rs 5, diesel by Rs 1 per litre in Pakistan",
-      "summary": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates",
-      "summaryEn": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates",
-      "body": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates set to take effect from midnight on December 18.\nUnder the latest notification iss...",
-      "bodyEn": "The federal government has announced a fresh reduction in petroleum prices, lowering petrol by Rs5 per litre and high-speed diesel (HSD) by Rs1, with the revised rates set to take effect from midnight on December 18.\nUnder the latest notification iss..."
     }
   ]
 }
