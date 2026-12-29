@@ -1,14 +1,31 @@
 {
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "articles": [
     {
-      "id": "live-1798479006959-0",
+      "id": "live-1798558659647-0",
+      "flag": "🇮🇷",
+      "category": "ОПЕК",
+      "categoryEn": "OPEC",
+      "date": "2026-12-29",
+      "source": "Livemint",
+      "featured": true,
+      "url": "https://www.livemint.com/news/india/fuel-prices-on-december-29-tuesday-check-how-much-petrol-diesel-cost-across-major-indian-cities-full-list-11798507205538.html",
+      "isLive": true,
+      "title": "Fuel prices on December 29, Tuesday: Check how much petrol, diesel cost across major Indian cities - Full list",
+      "titleEn": "Fuel prices on December 29, Tuesday: Check how much petrol, diesel cost across major Indian cities - Full list",
+      "summary": "Petrol and diesel prices remained largely unchanged across major Indian cities on December 29. Meanwhile, global oil prices held firm amid the US-Iran deadlock and attacks on vessels in the Middle East, as Donald Trump claimed the conflict had entered its 'final period'.",
+      "summaryEn": "Petrol and diesel prices remained largely unchanged across major Indian cities on December 29. Meanwhile, global oil prices held firm amid the US-Iran deadlock and attacks on vessels in the Middle East, as Donald Trump claimed the conflict had entered its 'final period'.",
+      "body": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern...",
+      "bodyEn": "Swati Gandhi\nSwati Gandhi is a digital journalist with over four years of experience, specialising in international and geopolitical issues. Her work focuses on foreign policy, global power shifts, and the political and economic forces shaping intern..."
+    },
+    {
+      "id": "live-1798558659647-1",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
       "date": "2026-12-28",
       "source": "Livemint",
-      "featured": true,
+      "featured": false,
       "url": "https://www.livemint.com/news/india/petrol-diesel-prices-today-december-28-check-rates-in-delhi-mumbai-noida-bengaluru-chennai-and-other-cities-11798419956672.html",
       "isLive": true,
       "title": "Petrol, diesel prices today, December 28: Check rates in Delhi, Mumbai, Noida, Bengaluru, Chennai and other cities",
@@ -19,7 +36,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1798479006959-1",
+      "id": "live-1798558659647-2",
       "flag": "📰",
       "category": "Европа",
       "categoryEn": "Europe",
@@ -36,7 +53,7 @@
       "bodyEn": "Second-hand car prices in Spain are beginning to fall after years of increases that made the country one of Europe's more expensive markets for used vehicles\nThe average advertised price reached €16,985 in November 2026, representing a 6.2 per cent r..."
     },
     {
-      "id": "live-1798479006960-2",
+      "id": "live-1798558659647-3",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -53,7 +70,7 @@
       "bodyEn": "Livemint\nFor about a decade, Livemint—News Desk has been a credible source for authentic and timely news, and well-researched analysis on national news, business, personal finance, corporates, politics and geopolitics. We bring the latest updates on ..."
     },
     {
-      "id": "live-1798479006960-3",
+      "id": "live-1798558659647-4",
       "flag": "🇮🇳",
       "category": "Азия",
       "categoryEn": "Asia",
@@ -70,7 +87,7 @@
       "bodyEn": "State-run oil marketing companies (OMCs) incurred losses of ₹88,153 crore on the sale of petrol and diesel between April and November 2026 as international crude oil prices surged amid the West Asia crisis, but limited retail price increases to shiel..."
     },
     {
-      "id": "live-1798479006960-4",
+      "id": "live-1798558659648-5",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -87,7 +104,7 @@
       "bodyEn": "Synopsis\nOil companies incurred Rs 88,153 crore losses from April to November 2026 as crude prices surged. Retail prices rose about ₹7.50 per litre, while companies absorbed costs and the government cut taxes. Delhi petrol and diesel prices stood at ..."
     },
     {
-      "id": "live-1798479006960-5",
+      "id": "live-1798558659648-6",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -104,7 +121,7 @@
       "bodyEn": "New Delhi: Public sector oil marketing companies incurred losses of Rs 88,153 crore on petrol and diesel sales between April and November 2026, as they absorbed rising crude oil import costs to protect consumers amid the Middle East conflict, Parliam..."
     },
     {
-      "id": "live-1798479006960-6",
+      "id": "live-1798558659648-7",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -121,7 +138,7 @@
       "bodyEn": "New Delhi [India], December 24 (ANI): Public sector oil marketing companies (OMCs) suffered losses of Rs 88,153 crore on the sale of petrol and diesel between April and November 2026, limiting the scope for significant reductions in retail fuel price..."
     },
     {
-      "id": "live-1798479006960-7",
+      "id": "live-1798558659648-8",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -138,7 +155,7 @@
       "bodyEn": "Oil marketing companies that operate as public sector undertaking may take the \"appropriate decision\" on pricing of their petroleum products after suffering losses of up to Rs 88,153 crore, as per a statement to the Parliament by Suresh Gopi, the Min..."
     },
     {
-      "id": "live-1798479006960-8",
+      "id": "live-1798558659648-9",
       "flag": "📰",
       "category": "ОПЕК",
       "categoryEn": "OPEC",
@@ -153,125 +170,6 @@
       "summaryEn": "Nayara Energy cuts petrol prices by ₹5 per litre and diesel by ₹3 across 7,200 outlets, reversing previous hikes due to falling crude prices while state-run fuel prices remain steady amid market losses.",
       "body": "State-run oil marketing companies (OMCs), which account for about 90% of India’s fuel retail market, have held pump prices steady since May 25 despite sharp swings in global crude prices.\nPetrol continues to retail at ₹102.12 a litre and diesel at ₹9...",
       "bodyEn": "State-run oil marketing companies (OMCs), which account for about 90% of India’s fuel retail market, have held pump prices steady since May 25 despite sharp swings in global crude prices.\nPetrol continues to retail at ₹102.12 a litre and diesel at ₹9..."
-    },
-    {
-      "id": "live-1798479006960-9",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-23",
-      "source": "The Tribune",
-      "featured": false,
-      "url": "https://www.tribuneindia.com/news/india/nayara-energy-lowers-petrol-and-diesel-prices-by-rs-5-and-rs-3-puts-attention-on-state-run-companies/",
-      "isLive": true,
-      "title": "Nayara Energy lowers petrol and diesel prices by Rs 5 and Rs 3, puts attention on state",
-      "titleEn": "Nayara Energy lowers petrol and diesel prices by Rs 5 and Rs 3, puts attention on state",
-      "summary": "Nayara Energy, India's biggest private fuel retailer, cut petrol prices by Rs 5 per litre and diesel rates by Rs 3 per litre on Wednesday, reversing a previous increase amid softening international crude oil prices, according to sources.",
-      "summaryEn": "Nayara Energy, India's biggest private fuel retailer, cut petrol prices by Rs 5 per litre and diesel rates by Rs 3 per litre on Wednesday, reversing a previous increase amid softening international crude oil prices, according to sources.",
-      "body": "Nayara Energy, India's biggest private fuel retailer, cut petrol prices by Rs 5 per litre and diesel rates by Rs 3 per litre on Wednesday, reversing a previous increase amid softening international crude oil prices, according to sources.\nThe price cu...",
-      "bodyEn": "Nayara Energy, India's biggest private fuel retailer, cut petrol prices by Rs 5 per litre and diesel rates by Rs 3 per litre on Wednesday, reversing a previous increase amid softening international crude oil prices, according to sources.\nThe price cu..."
-    },
-    {
-      "id": "live-1798479006960-10",
-      "flag": "🇮🇷",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-23",
-      "source": "Devdiscourse",
-      "featured": false,
-      "url": "https://www.devdiscourse.com/article/business/4024948-nayara-energy-cuts-petrol-by-rs-5-diesel-by-rs-3-per-litre-rates-remain-higher-than-at-psu-outlets",
-      "isLive": true,
-      "title": "Nayara Energy cuts petrol by Rs 5, diesel by Rs 3 per litre, rates remain higher than at PSU outlets",
-      "titleEn": "Nayara Energy cuts petrol by Rs 5, diesel by Rs 3 per litre, rates remain higher than at PSU outlets",
-      "summary": "Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase announced amid a surge in global crude oil prices following the US-Iran war.",
-      "summaryEn": "Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase announced amid a surge in global crude oil prices following the US-Iran war.",
-      "body": "Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase announced amid a surge in global crude oil ...",
-      "bodyEn": "Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase announced amid a surge in global crude oil ..."
-    },
-    {
-      "id": "live-1798479006960-11",
-      "flag": "🇮🇷",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-23",
-      "source": "The Tribune",
-      "featured": false,
-      "url": "https://www.tribuneindia.com/news/business/nayara-energy-cuts-petrol-by-rs-5-diesel-by-rs-3-per-litre-rates-remain-higher-than-at-psu-outlets/",
-      "isLive": true,
-      "title": "Nayara Energy cuts petrol by Rs 5, diesel by Rs 3 per litre, rates remain higher than at PSU outlets",
-      "titleEn": "Nayara Energy cuts petrol by Rs 5, diesel by Rs 3 per litre, rates remain higher than at PSU outlets",
-      "summary": "Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase announced amid a surge in global crude oil prices following the US-Iran war.",
-      "summaryEn": "Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase announced amid a surge in global crude oil prices following the US-Iran war.",
-      "body": "New Delhi [India], December 23 (ANI): Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase annou...",
-      "bodyEn": "New Delhi [India], December 23 (ANI): Private fuel retailer Nayara Energy on Wednesday cut petrol prices by Rs 5 per litre and diesel prices by Rs 3 per litre across its network of more than 7,000 retail outlets, rolling back the price increase annou..."
-    },
-    {
-      "id": "live-1798479006960-12",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-23",
-      "source": "Free Press Journal",
-      "featured": false,
-      "url": "https://www.freepressjournal.in/business/relief-at-the-fuel-pump-as-nayara-cuts-petrol-by-5-diesel-by-3-cooling-crude-oil-prices-drive-rollback",
-      "isLive": true,
-      "title": "Relief At The Fuel Pump As Nayara Cuts Petrol By ₹5 & Diesel By ₹3, Cooling Crude Oil Prices Drive Rollback",
-      "titleEn": "Relief At The Fuel Pump As Nayara Cuts Petrol By ₹5 & Diesel By ₹3, Cooling Crude Oil Prices Drive Rollback",
-      "summary": "Nayara Energy cuts petrol prices by ₹5 and diesel by ₹3 per litre across 7,200 outlets as global crude oil prices ease, while state-owned fuel retailers keep their rates unchanged.",
-      "summaryEn": "Nayara Energy cuts petrol prices by ₹5 and diesel by ₹3 per litre across 7,200 outlets as global crude oil prices ease, while state-owned fuel retailers keep their rates unchanged.",
-      "body": "Mumbai: Nayara Energy, India's largest private fuel retailer, on Wednesday reduced petrol prices by ₹5 per litre and diesel prices by ₹3 per litre, offering relief to consumers amid easing international crude oil prices.\nThe fuel price reduction has ...",
-      "bodyEn": "Mumbai: Nayara Energy, India's largest private fuel retailer, on Wednesday reduced petrol prices by ₹5 per litre and diesel prices by ₹3 per litre, offering relief to consumers amid easing international crude oil prices.\nThe fuel price reduction has ..."
-    },
-    {
-      "id": "live-1798479006960-13",
-      "flag": "🇮🇳",
-      "category": "Азия",
-      "categoryEn": "Asia",
-      "date": "2026-12-23",
-      "source": "NewsBytes",
-      "featured": false,
-      "url": "https://www.newsbytesapp.com/news/business/nayara-energy-reduces-petrol-and-diesel-prices-in-india/story",
-      "isLive": true,
-      "title": "Nayara cuts petrol prices by ₹5, diesel by ₹3",
-      "titleEn": "Nayara cuts petrol prices by ₹5, diesel by ₹3",
-      "summary": "Nayara Energy, India's largest private fuel retailer, has reduced petrol prices by ₹5 per litre and diesel prices by ₹3 per litre, responding to global market fluctuations.",
-      "summaryEn": "Nayara Energy, India's largest private fuel retailer, has reduced petrol prices by ₹5 per litre and diesel prices by ₹3 per litre, responding to global market fluctuations.",
-      "body": "The revised prices have been implemented across Nayara Energy's about 7,200 outlets. The decision comes as international benchmark rates have softened in recent weeks.\nEarlier, on October 3, the company had hiked petrol prices by ₹5 per liter and die...",
-      "bodyEn": "The revised prices have been implemented across Nayara Energy's about 7,200 outlets. The decision comes as international benchmark rates have softened in recent weeks.\nEarlier, on October 3, the company had hiked petrol prices by ₹5 per liter and die..."
-    },
-    {
-      "id": "live-1798479006960-14",
-      "flag": "🇮🇷",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-23",
-      "source": "CNBC TV18",
-      "featured": false,
-      "url": "https://www.cnbctv18.com/energy/nayara-rolls-back-fuel-price-hikes-cuts-petrol-by-%e2%82%b95-and-diesel-by-%e2%82%b93-across-india-20059255.htm",
-      "isLive": true,
-      "title": "Nayara rolls back fuel price hikes, cuts petrol by ₹5 and diesel by ₹3 across India",
-      "titleEn": "Nayara rolls back fuel price hikes, cuts petrol by ₹5 and diesel by ₹3 across India",
-      "summary": "Nayara Energy has cut petrol prices by ₹5 and diesel by ₹3 per litre across its 7,200 outlets, reversing October's price hike as global crude oil rates ease after the US-Iran war.",
-      "summaryEn": "Nayara Energy has cut petrol prices by ₹5 and diesel by ₹3 per litre across its 7,200 outlets, reversing October's price hike as global crude oil rates ease after the US-Iran war.",
-      "body": "Nayara Energy, India’s largest private fuel retailer, on Wednesday cut petrol prices by ₹5 a litre and diesel prices by ₹3 per litre as it began rolling back fuel rate increases driven by the global surge following the US-Iran war.\nThe company cut pe...",
-      "bodyEn": "Nayara Energy, India’s largest private fuel retailer, on Wednesday cut petrol prices by ₹5 a litre and diesel prices by ₹3 per litre as it began rolling back fuel rate increases driven by the global surge following the US-Iran war.\nThe company cut pe..."
-    },
-    {
-      "id": "live-1798479006960-15",
-      "flag": "📰",
-      "category": "ОПЕК",
-      "categoryEn": "OPEC",
-      "date": "2026-12-21",
-      "source": "Euro Weekly News",
-      "featured": false,
-      "url": "https://euroweeklynews.com/report/what-factors-could-shape-global-energy-prices-in-2027.html",
-      "isLive": true,
-      "title": "What factors could shape Global Energy Prices in 2027?",
-      "titleEn": "What factors could shape Global Energy Prices in 2027?",
-      "summary": "Oil supply, politics, economic growth, renewables, weather and data centres could all shape what we pay for fuel, electricity and heating in 2027. Here is what to watch",
-      "summaryEn": "Oil supply, politics, economic growth, renewables, weather and data centres could all shape what we pay for fuel, electricity and heating in 2027. Here is what to watch",
-      "body": "Global energy prices are influenced by everything from economic growth and political tensions to changing weather patterns. As 2027 approaches, several factors could determine how much households and businesses pay for fuel, electricity and heating.\n...",
-      "bodyEn": "Global energy prices are influenced by everything from economic growth and political tensions to changing weather patterns. As 2027 approaches, several factors could determine how much households and businesses pay for fuel, electricity and heating.\n..."
     }
   ]
 }
